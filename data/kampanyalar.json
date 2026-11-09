@@ -1,12 +1,24 @@
 {
  "kaynak": "https://isbirligim.com.tr",
- "cekilme": "2026-11-02",
+ "cekilme": "2026-11-09",
  "kampanyalar": [
   {
    "id": "b3e5179a-5832-4dd5-9078-f8ef94f4c3a7",
    "baslik": "Kahve Yanında Geleneksel Lezzet Lokum — Ertokuş Efendi’yle Tadını Paylaş",
    "marka": "Ertokuş Efendi",
    "aciklama": "Bu kampanya, Ertokuş Efendi’nin kahve ve lokum ürünlerini yalnızca tanıtmak yerine, onları günlük hayatın keyifli ve paylaşılabilir anlarına yerleştirmeyi amaçlar. Ana iletişim fikri, ürünün “kahve yanında ikram” olmanın ötesinde; misafirlik, hediyeleşme, bayram, ofis molası ve kendine küçük bir ödül verme anlarında kullanılabilen geleneksel bir lezzet olduğudur."
+  },
+  {
+   "id": "87509cbd-277b-4a26-b3b0-531c36a7350a",
+   "baslik": "11.11 indirimi: Bitki desteği ve bahçe direği için 3 mikro influencer",
+   "marka": "Yaysepeti",
+   "aciklama": "11.11 indirimimizi duyurmak için 3 mikro influencer ile çalışmak istiyoruz. Merdiven Tipi Bitki Desteği ve Bahçe Direği İkili Set kargoyla gönderiyoruz, ürünler içerik üreticisinde kalır.\n\nİndirim: %50\nİndirim tarihleri: 9-11 Kasım\nÜrün kargoda: en geç 7 Kasım\nYayın: 9-11 Kasım"
+  },
+  {
+   "id": "42efee89-1ca0-45c5-a463-3db850b06f44",
+   "baslik": "FGSTrade – %10 Komisyonlu Satış Ortaklığı",
+   "marka": "fgstrade",
+   "aciklama": "FGSTrade, uluslararası ticaret yapan firmalar için ithalatçı, ihracatçı ve tedarikçi araştırması, gümrük verileri ve yapay zekâ destekli pazar analizleri sunar.\n\nInfluencerlara 1 aylık ücretsiz kullanım ve özel indirim kodu sağlanır. Takipçileri %10 indirim kazanırken influencer, indirim sonrası KDV hariç gerçekleşen ve iade edilmeyen abonelik satışlarından %10 komisyon kazanır. Sabit ücret ve ön ödeme yoktur."
   }
  ]
 }

@@ -1,18 +1,18 @@
 {
  "kaynak": "https://isbirligim.com.tr",
- "cekilme": "2026-11-02",
- "tarih": "2026-11-02",
+ "cekilme": "2026-11-09",
+ "tarih": "2026-11-09",
  "takipciyeGore": [
   {
    "ad": "10 binin altı (nano/mikro)",
-   "adet": 244,
+   "adet": 281,
    "reels": 1000,
    "gonderi": 1000,
    "hikaye": 500
   },
   {
    "ad": "10–50 bin (mikro)",
-   "adet": 113,
+   "adet": 129,
    "reels": 2500,
    "gonderi": 2000,
    "hikaye": 1000
@@ -26,8 +26,8 @@
   },
   {
    "ad": "100 bin ve üzeri",
-   "adet": 31,
-   "reels": 5000,
+   "adet": 36,
+   "reels": 7000,
    "gonderi": 5000,
    "hikaye": 2000
   }
@@ -35,72 +35,72 @@
  "kategoriyeGore": [
   {
    "ad": "Yaşam & Lifestyle",
-   "adet": 265,
+   "adet": 307,
    "reels": 2000,
-   "gonderi": 1000,
+   "gonderi": 1200,
    "hikaye": 750
   },
   {
    "ad": "Moda & Güzellik",
-   "adet": 250,
+   "adet": 290,
    "reels": 2000,
    "gonderi": 1000,
    "hikaye": 750
   },
   {
    "ad": "Yemek & Mutfak",
-   "adet": 180,
-   "reels": 2000,
-   "gonderi": 1000,
-   "hikaye": 700
-  },
-  {
-   "ad": "Seyahat",
-   "adet": 145,
+   "adet": 207,
    "reels": 2000,
    "gonderi": 1000,
    "hikaye": 750
   },
   {
+   "ad": "Seyahat",
+   "adet": 165,
+   "reels": 2000,
+   "gonderi": 1500,
+   "hikaye": 750
+  },
+  {
    "ad": "Anne & Çocuk",
-   "adet": 134,
+   "adet": 157,
    "reels": 2000,
    "gonderi": 1000,
    "hikaye": 500
   },
   {
    "ad": "Fitness & Sağlık",
-   "adet": 93,
+   "adet": 104,
    "reels": 2000,
    "gonderi": 1500,
    "hikaye": 1000
   },
   {
    "ad": "Eğitim",
-   "adet": 81,
+   "adet": 95,
    "reels": 2000,
    "gonderi": 1000,
-   "hikaye": 700
+   "hikaye": 750
   },
   {
    "ad": "Teknoloji",
-   "adet": 78,
+   "adet": 91,
    "reels": 2000,
    "gonderi": 1000,
    "hikaye": 500
   },
   {
    "ad": "Otomotiv",
-   "adet": 26,
-   "reels": 2250,
+   "adet": 31,
+   "reels": 2500,
    "gonderi": 1500,
    "hikaye": 500
   },
   {
    "ad": "Gaming",
-   "adet": 25,
+   "adet": 30,
    "reels": 1000,
-   "gonderi": 625,
+   "gonderi": 1000,
    "hikaye": 500
   }
  ]
