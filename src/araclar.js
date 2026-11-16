@@ -182,7 +182,7 @@ export function profilAnalizi(veri, g = {}) {
 }
 
 export function kampanyaListesi(veri, g = {}) {
-  const k = veri.kampanyalar.filter((c) => !g.kategori || sade(c.aciklama + c.baslik).includes(sade(g.kategori)));
+  const k = veri.kampanyalar.filter((c) => !g.kategori || kategoriEsles(g.kategori, [c.kategori ?? ""]) || sade(c.aciklama + c.baslik).includes(sade(g.kategori)));
   return { aktif_kampanya: k.length, kampanyalar: k.map((c) => ({ ...c, url: `${SITE}/kampanya/${c.id}` })) };
 }
 

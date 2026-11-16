@@ -12,7 +12,11 @@ const get = async (u) => {
 };
 const ENT = { "&amp;": "&", "&#39;": "'", "&quot;": '"', "&lt;": "<", "&gt;": ">" };
 const txt = (s) => s.replace(/<[^>]+>/g, " ").replace(/&(amp|#39|quot|lt|gt);/g, (m) => ENT[m]).replace(/[ \t]+/g, " ").trim();
-const kok = (h) => h.split('<div id="root">')[1] ?? "";
+// Yalnızca sayfanın ana içeriği (<main>); site alt menüsü (nav) dahil edilmez.
+const kok = (h) => {
+  const r = h.split('<div id="root">')[1] ?? "";
+  return r.match(/<main[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? r;
+};
 
 export function takipciSayisi(s) {
   const m = s.trim().match(/^([\d.,]+)\s*(B|M|Mn)?/);
@@ -57,6 +61,29 @@ export function fiyatRehberiAyristir(html) {
   return { tarih, takipciyeGore: veri[0] ?? [], kategoriyeGore: veri[1] ?? [] };
 }
 
+export function kampanyaAyristir(id, html) {
+  const b = kok(html);
+  const baslik = txt(b.match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? "");
+  const ps = [...b.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => txt(m[1].replace(/<br\s*\/?>/g, "\n")));
+  // Yeni biçim: "Marka: X · Kategori: Y · Son başvuru: Z · Bütçe: W"
+  const metaI = ps.findIndex((p) => /^Marka:/.test(p));
+  const alan = (ad) => metaI < 0 ? null : (ps[metaI].split("·").map((s) => s.trim()).find((s) => s.startsWith(ad + ":"))?.slice(ad.length + 1).trim() ?? null);
+  const bolum = (baslikMetni) => {
+    const m = b.match(new RegExp(`<h2>${baslikMetni}</h2>([\\s\\S]*?)(?=<h2>|$)`));
+    return m ? m[1] : "";
+  };
+  const teslimatlar = [...bolum("Teslim edilecekler").matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => txt(m[1]));
+  const aranan = txt(bolum("Aranan içerik üreticisi").replace(/<br\s*\/?>/g, "\n").replace(/<\/p>/g, "\n"));
+  const govde = metaI >= 0 ? ps[metaI + 1] ?? "" : ps.slice(1).join("\n");
+  return {
+    id, baslik,
+    marka: metaI >= 0 ? alan("Marka") : (ps[0] ?? ""),
+    kategori: alan("Kategori"), son_basvuru: alan("Son başvuru"), butce: alan("Bütçe"),
+    teslimatlar,
+    aciklama: [govde, aranan && `Aranan: ${aranan}`].filter(Boolean).join("\n").slice(0, 1200),
+  };
+}
+
 async function havuz(isler, n, fn) {
   const out = new Array(isler.length); let i = 0;
   await Promise.all(Array.from({ length: n }, async () => { while (i < isler.length) { const k = i++; out[k] = await fn(isler[k]); } }));
@@ -70,11 +97,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     .sort((a, b) => b.takipci - a.takipci);
   const fiyatRehberi = fiyatRehberiAyristir(await get(`${B}/influencer-fiyatlari`));
   const kIds = [...new Set([...sitemap.matchAll(/\/kampanya\/([0-9a-f-]{36})/g)].map((m) => m[1]))];
-  const kampanyalar = await havuz(kIds, 4, async (id) => {
-    const b = kok(await get(`${B}/kampanya/${id}`));
-    const ps = [...b.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => txt(m[1]));
-    return { id, baslik: txt(b.match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? ""), marka: ps[0] ?? "", aciklama: (ps.slice(1).join("\n")).slice(0, 1200) };
-  });
+  const kampanyalar = await havuz(kIds, 4, async (id) => kampanyaAyristir(id, await get(`${B}/kampanya/${id}`)));
   const meta = { kaynak: B, cekilme: new Date().toISOString().slice(0, 10) };
   await writeFile(new URL("../data/influencerlar.json", import.meta.url), JSON.stringify({ ...meta, influencerlar }, null, 1));
   await writeFile(new URL("../data/fiyat-rehberi.json", import.meta.url), JSON.stringify({ ...meta, ...fiyatRehberi }, null, 1));

@@ -1,33 +1,33 @@
 {
  "kaynak": "https://isbirligim.com.tr",
- "cekilme": "2026-11-09",
- "tarih": "2026-11-09",
+ "cekilme": "2026-11-16",
+ "tarih": "2026-11-16",
  "takipciyeGore": [
   {
    "ad": "10 binin altı (nano/mikro)",
-   "adet": 281,
-   "reels": 1000,
+   "adet": 296,
+   "reels": 1500,
    "gonderi": 1000,
    "hikaye": 500
   },
   {
    "ad": "10–50 bin (mikro)",
-   "adet": 129,
+   "adet": 140,
    "reels": 2500,
    "gonderi": 2000,
    "hikaye": 1000
   },
   {
    "ad": "50–100 bin (orta)",
-   "adet": 30,
+   "adet": 37,
    "reels": 5000,
-   "gonderi": 2000,
+   "gonderi": 2500,
    "hikaye": 2000
   },
   {
    "ad": "100 bin ve üzeri",
-   "adet": 36,
-   "reels": 7000,
+   "adet": 39,
+   "reels": 6000,
    "gonderi": 5000,
    "hikaye": 2000
   }
@@ -35,72 +35,72 @@
  "kategoriyeGore": [
   {
    "ad": "Yaşam & Lifestyle",
-   "adet": 307,
+   "adet": 329,
    "reels": 2000,
-   "gonderi": 1200,
-   "hikaye": 750
+   "gonderi": 1500,
+   "hikaye": 800
   },
   {
    "ad": "Moda & Güzellik",
-   "adet": 290,
+   "adet": 308,
    "reels": 2000,
-   "gonderi": 1000,
-   "hikaye": 750
+   "gonderi": 1200,
+   "hikaye": 1000
   },
   {
    "ad": "Yemek & Mutfak",
-   "adet": 207,
-   "reels": 2000,
-   "gonderi": 1000,
-   "hikaye": 750
-  },
-  {
-   "ad": "Seyahat",
-   "adet": 165,
+   "adet": 221,
    "reels": 2000,
    "gonderi": 1500,
    "hikaye": 750
   },
   {
    "ad": "Anne & Çocuk",
-   "adet": 157,
+   "adet": 174,
    "reels": 2000,
    "gonderi": 1000,
-   "hikaye": 500
+   "hikaye": 700
+  },
+  {
+   "ad": "Seyahat",
+   "adet": 169,
+   "reels": 2500,
+   "gonderi": 1500,
+   "hikaye": 1000
   },
   {
    "ad": "Fitness & Sağlık",
-   "adet": 104,
+   "adet": 112,
+   "reels": 2500,
+   "gonderi": 1500,
+   "hikaye": 1000
+  },
+  {
+   "ad": "Teknoloji",
+   "adet": 99,
+   "reels": 2000,
+   "gonderi": 1000,
+   "hikaye": 875
+  },
+  {
+   "ad": "Eğitim",
+   "adet": 96,
    "reels": 2000,
    "gonderi": 1500,
    "hikaye": 1000
   },
   {
-   "ad": "Eğitim",
-   "adet": 95,
+   "ad": "Gaming",
+   "adet": 32,
    "reels": 2000,
-   "gonderi": 1000,
-   "hikaye": 750
-  },
-  {
-   "ad": "Teknoloji",
-   "adet": 91,
-   "reels": 2000,
-   "gonderi": 1000,
+   "gonderi": 1250,
    "hikaye": 500
   },
   {
    "ad": "Otomotiv",
-   "adet": 31,
+   "adet": 32,
    "reels": 2500,
    "gonderi": 1500,
-   "hikaye": 500
-  },
-  {
-   "ad": "Gaming",
-   "adet": 30,
-   "reels": 1000,
-   "gonderi": 1000,
    "hikaye": 500
   }
  ]

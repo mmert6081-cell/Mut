@@ -1,24 +1,44 @@
 {
  "kaynak": "https://isbirligim.com.tr",
- "cekilme": "2026-11-09",
+ "cekilme": "2026-11-16",
  "kampanyalar": [
-  {
-   "id": "b3e5179a-5832-4dd5-9078-f8ef94f4c3a7",
-   "baslik": "Kahve Yanında Geleneksel Lezzet Lokum — Ertokuş Efendi’yle Tadını Paylaş",
-   "marka": "Ertokuş Efendi",
-   "aciklama": "Bu kampanya, Ertokuş Efendi’nin kahve ve lokum ürünlerini yalnızca tanıtmak yerine, onları günlük hayatın keyifli ve paylaşılabilir anlarına yerleştirmeyi amaçlar. Ana iletişim fikri, ürünün “kahve yanında ikram” olmanın ötesinde; misafirlik, hediyeleşme, bayram, ofis molası ve kendine küçük bir ödül verme anlarında kullanılabilen geleneksel bir lezzet olduğudur."
-  },
-  {
-   "id": "87509cbd-277b-4a26-b3b0-531c36a7350a",
-   "baslik": "11.11 indirimi: Bitki desteği ve bahçe direği için 3 mikro influencer",
-   "marka": "Yaysepeti",
-   "aciklama": "11.11 indirimimizi duyurmak için 3 mikro influencer ile çalışmak istiyoruz. Merdiven Tipi Bitki Desteği ve Bahçe Direği İkili Set kargoyla gönderiyoruz, ürünler içerik üreticisinde kalır.\n\nİndirim: %50\nİndirim tarihleri: 9-11 Kasım\nÜrün kargoda: en geç 7 Kasım\nYayın: 9-11 Kasım"
-  },
   {
    "id": "42efee89-1ca0-45c5-a463-3db850b06f44",
    "baslik": "FGSTrade – %10 Komisyonlu Satış Ortaklığı",
    "marka": "fgstrade",
-   "aciklama": "FGSTrade, uluslararası ticaret yapan firmalar için ithalatçı, ihracatçı ve tedarikçi araştırması, gümrük verileri ve yapay zekâ destekli pazar analizleri sunar.\n\nInfluencerlara 1 aylık ücretsiz kullanım ve özel indirim kodu sağlanır. Takipçileri %10 indirim kazanırken influencer, indirim sonrası KDV hariç gerçekleşen ve iade edilmeyen abonelik satışlarından %10 komisyon kazanır. Sabit ücret ve ön ödeme yoktur."
+   "kategori": "Teknoloji",
+   "son_basvuru": "2 Şubat 2027",
+   "butce": "Teklife açık",
+   "teslimatlar": [
+    "1 Instagram Reels tanıtım videosu",
+    "2 Instagram Story paylaşımı",
+    "Özel indirim kodunun paylaşılması",
+    "Satış ortaklığı süresince içeriklerin erişilebilir tutulması"
+   ],
+   "aciklama": "FGSTrade, uluslararası ticaret yapan firmalar için ithalatçı, ihracatçı ve tedarikçi araştırması, gümrük verileri ve yapay zekâ destekli pazar analizleri sunar.\n\nInfluencerlara 1 aylık ücretsiz kullanım ve özel indirim kodu sağlanır. Takipçileri %10 indirim kazanırken influencer, indirim sonrası KDV hariç gerçekleşen ve iade edilmeyen abonelik satışlarından %10 komisyon kazanır. Sabit ücret ve ön ödeme yoktur.\nAranan: İş dünyası, girişimcilik, e-ticaret, ithalat, ihracat veya teknoloji alanlarında içerik üreten influencerlar tercih edilir.\n\nFGSTrade'in gerçek kullanımını gösteren özgün tanıtım içerikleri hazırlanmalı, influencerın kendi hesabında paylaşılmalı ve özel indirim kodu belirtilmelidir. Reklam iş birliği açıkça belirtilmelidir."
+  },
+  {
+   "id": "d4091539-2343-4792-a7d6-65e9c38fab9f",
+   "baslik": "Dış Ticaret Sertifika Programı – Her Kayıtta %10 Influencer Komisyonu",
+   "marka": "fgstrade",
+   "kategori": "Eğitim",
+   "son_basvuru": "9 Şubat 2027",
+   "butce": "Teklife açık",
+   "teslimatlar": [],
+   "aciklama": "Dış Ticaret Sertifika Programımız için içerik üreticileri ve influencerlarla satış ortaklığı iş birliği başlatıyoruz.\n\nProgramımız, dış ticaret alanında kariyer yapmak, mesleki bilgisini geliştirmek veya uluslararası ticaret faaliyetlerine başlamak isteyen öğrencilere, profesyonellere ve girişimcilere yöneliktir.\n\nEğitimde ithalat, ihracat, uluslararası ticaret süreçleri ve uygulamaya yönelik dış ticaret bilgileri ele alınmaktadır.\n\nİŞ BİRLİĞİ KOŞULLARI\n\n• Influencerlara özel referans kodu tanımlanacaktır.\n• Referans koduyla gerçekleşen ve ödemesi tamamlanan her kesin kayıt için %10 komisyon ödenecektir.\n• Sabit reklam veya paylaşım ücreti bulunmamaktadır.\n• Komisyon yalnızca gerçekleşen satışlar üzerinden hesaplanacaktır.\n\nPROGRAM DETAYLARI VE KAYIT:\n\nhttps://www.fgstrade.com/dis-ticaret-sertifika-programi\n\nDış ticaret, eğitim, kariyer ve iş dünyası alanlarında içerik üreten influencerlarla iş birliğine açığız."
+  },
+  {
+   "id": "8d14fb83-e487-4c1c-9d7c-33831a493525",
+   "baslik": "Kasım ayı mum workshop",
+   "marka": "esinti mum design",
+   "kategori": "Eğitim",
+   "son_basvuru": "30 Kasım 2026",
+   "butce": "3.000 ₺",
+   "teslimatlar": [
+    "1 Reels",
+    "3 Hikâye (konum etiketiyle)"
+   ],
+   "aciklama": "Kasım ayı boyun ümraniye çarşı da bulunan atolyemiz de mum çocuk workshop 350TL\nYetişkin 500TL\nAranan: Atatürk Mahallesi Kocasinan Sokak no 26 b ümraniye İstanbul \nSaat 15:00/18:00\n[telefon gizlendi]"
   }
  ]
 }
