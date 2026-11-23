@@ -1,6 +1,6 @@
 {
  "kaynak": "https://isbirligim.com.tr",
- "cekilme": "2026-11-16",
+ "cekilme": "2026-11-23",
  "influencerlar": [
   {
    "id": "5796d6cd-8c06-4117-91a6-a2f74dcd6b76",
@@ -517,6 +517,30 @@
    }
   },
   {
+   "id": "9279ac2e-2632-41f2-8041-00296787abc6",
+   "ad": "Merve demir",
+   "kullanici": "Merve.keserr_",
+   "kategoriler": [
+    "Seyahat",
+    "Yaşam & Lifestyle",
+    "Anne & Çocuk"
+   ],
+   "sehir": "Mersin",
+   "takipci": 104000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Merhaba ben instada 5.820 tiktokta 98.200 takipçisi olan günlük vlog mizah içerikleri çeken içerik üreticisiyim ve iş birliği yapmak istiyorum.",
+   "fiyatlar": {
+    "Reels": 500,
+    "Gönderi": 500,
+    "Hikâye": 300,
+    "Video": 500
+   }
+  },
+  {
    "id": "1c873a59-f56c-4deb-9f2c-8473c2641490",
    "ad": "Sibel Balduz",
    "kullanici": "HeyyFamily",
@@ -862,6 +886,28 @@
    }
   },
   {
+   "id": "d330aa83-570d-4aff-9d36-217b5b66ae35",
+   "ad": "pınar toraman",
+   "kullanici": "pnar.trmn",
+   "kategoriler": [
+    "Anne & Çocuk",
+    "Yaşam & Lifestyle",
+    "Yemek & Mutfak"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 57000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Anne&Lifestyle I İstanbul\niki çocuklu şehir hayatı\netkinlik*kombin*Mekan",
+   "fiyatlar": {
+    "Reels": 5000,
+    "Gönderi": 3000,
+    "Hikâye": 1700
+   }
+  },
+  {
    "id": "d081b46d-e494-46b0-a20d-21edae11da95",
    "ad": "Selen Bostancı",
    "kullanici": "seleninblogu24",
@@ -1089,6 +1135,30 @@
    }
   },
   {
+   "id": "5186a6e6-d83a-43ff-9960-045cf3fb5a5a",
+   "ad": "Elif Altun",
+   "kullanici": "elifaltunblog",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Anne & Çocuk",
+    "Yaşam & Lifestyle",
+    "Seyahat"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 33000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Evli ve bir kız çocuk annesiyim. Laborantım ama şuan sadece içerik üretiyorum. Kitlem genel olarak kadınlardan oluşuyor. Anne bebek, aile, eş paylaşımlarımın yanı sıra çocukla gezi tatil gibi paylaşımlarımda dikkat çekiyor",
+   "fiyatlar": {
+    "Reels": 7000,
+    "Gönderi": 4000,
+    "Hikâye": 1500
+   }
+  },
+  {
    "id": "8eecc747-920f-4ed8-b719-d68272f94271",
    "ad": "ESRA NUR YEŞİLDAĞ",
    "kullanici": "esragablan.blog",
@@ -1138,6 +1208,31 @@
     "Gönderi": 600,
     "Hikâye": 300,
     "Video": 1000
+   }
+  },
+  {
+   "id": "09a927db-7f67-402b-90e9-0e3f71aa32c5",
+   "ad": "Sokakgrafikeri",
+   "kullanici": "sokakgrafikeri",
+   "kategoriler": [
+    "Teknoloji",
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle",
+    "Seyahat",
+    "Anne & Çocuk"
+   ],
+   "sehir": "Ordu",
+   "takipci": 31000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Grafiker, fotoğrafçılık, tasarım hizmetleri",
+   "fiyatlar": {
+    "Reels": 15,
+    "Gönderi": 10,
+    "Hikâye": 10,
+    "Video": 20
    }
   },
   {
@@ -1211,6 +1306,54 @@
    }
   },
   {
+   "id": "574aade6-460f-4017-8cce-0891723b305b",
+   "ad": "Tuba Güllü",
+   "kullanici": "tbagllu",
+   "kategoriler": [
+    "Teknoloji",
+    "Gaming",
+    "Eğitim"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 29000,
+   "platform": [
+    "Instagram",
+    "YouTube"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "professionally curious geek\ntech, games & english˚｡",
+   "fiyatlar": {
+    "Reels": 1500,
+    "Gönderi": 1000,
+    "Hikâye": 1000,
+    "Video": 2000
+   }
+  },
+  {
+   "id": "c0eae8dd-379e-4ffd-b2b6-28b17f2ad0d3",
+   "ad": "Saime Gül Çiftçi",
+   "kullanici": "ogr.psk.saimegulll",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Eğitim",
+    "Yemek & Mutfak"
+   ],
+   "sehir": "Ankara",
+   "takipci": 28000,
+   "platform": [
+    "Instagram",
+    "YouTube"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Psikoloji 3.sınıf öğrencisiyim. Takipçilerime hayatımda yaşanan şeyleri paylaşıyorum.",
+   "fiyatlar": {
+    "Reels": 2000,
+    "Gönderi": 2000,
+    "Hikâye": 1000,
+    "Video": 2000
+   }
+  },
+  {
    "id": "79c8dbed-3f1d-4249-b0d8-a041c9d96d9f",
    "ad": "Esra koçak",
    "kullanici": "isbirligim.com.tr/@unanne",
@@ -1247,7 +1390,7 @@
     "TikTok"
    ],
    "dogrulanmis": false,
-   "hakkinda": "Mutfağında hergun yeni tarifler",
+   "hakkinda": "Merhaba,\n\nBen Burcu Baştürk. Instagram hesabımda yemek tarifleri ve mutfak içerikleri üretiyorum.\n\n27.389 takipçili hesabımda son 30 günde 12,2 milyon görüntülenmeye ve 6.478 net yeni takipçiye ulaştım.\n\nMarkanızla ücretli reklam ve ürün işbirliği gerçekleştirmek isterim.\n\nReklam seçeneklerim:\n\nReels ürün tanıtımı Hikâye reklamı Ürün kullanılarak hazırlanan tarif videosu Reels + hikâye reklam pake",
    "fiyatlar": {
     "Reels": 2500,
     "Gönderi": 2000,
@@ -1496,6 +1639,27 @@
    }
   },
   {
+   "id": "65ce423a-1d32-40be-8319-dc89e68d99a2",
+   "ad": "Yasemin",
+   "kullanici": "Buldukoğlu",
+   "kategoriler": [
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Giresun",
+   "takipci": 23000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Merhaba, ben Yasemin. Instagram hesabımda günlük yaşamdan, samimi sohbetlerden, eğlenceli anlardan ve doğal içeriklerden oluşan paylaşımlar yapıyorum.\n\nİçeriklerim geniş kitlelere ulaşıyor; yüksek izlenme, beğeni ve paylaşım oranlarıyla takipçilerimle güçlü bir etkileşim kuruyorum.\n\nMarkaların ürün ve hizmetlerini kendi tarzıma uygun, yaratıcı ve doğal içeriklerle tanıtmayı seviyorum.\n\nGüvenilir, ",
+   "fiyatlar": {
+    "Reels": 3000,
+    "Gönderi": 1000,
+    "Hikâye": 750,
+    "Video": 2000
+   }
+  },
+  {
    "id": "1a649d5b-76fe-4897-9c87-bdae254fcbb0",
    "ad": "Ebru Güner Koç",
    "kullanici": "ebruslihayat",
@@ -1632,6 +1796,28 @@
     "Gönderi": 1000,
     "Hikâye": 1000,
     "Video": 2500
+   }
+  },
+  {
+   "id": "b6a3ccf3-b659-4de1-935e-99cff7cd26c4",
+   "ad": "Duygu Yurdugül",
+   "kullanici": "duyguu_hali",
+   "kategoriler": [
+    "Yemek & Mutfak",
+    "Moda & Güzellik"
+   ],
+   "sehir": "Aydın",
+   "takipci": 19000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben Duygu.\n\nDuygu Hâli hesabımda Erzurum’un köklü mutfak kültürünü, unutulmaya yüz tutmuş yöresel lezzetleri, günlük yaşamı ve geleneklerimizi paylaşıyorum.\n\n19 bin kişilik topluluğumla samimi ve doğal bir bağ kuruyorum. Reels videolarım 100 binin üzerinde izlenmelere ulaşabiliyor.\n\nYemek, mutfak, gıda, ev yaşamı ve günlük hayat kategorilerinde özgün içerikler üretiyorum.\n\nMarkaların ürün",
+   "fiyatlar": {
+    "Reels": 2500,
+    "Gönderi": 2000,
+    "Hikâye": 1000,
+    "Video": 5000
    }
   },
   {
@@ -1990,6 +2176,25 @@
    }
   },
   {
+   "id": "a5798fa4-63b3-4657-ae94-e25663f31dc9",
+   "ad": "Hüseyin yörük",
+   "kullanici": "Familyglobal_07",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yemek & Mutfak"
+   ],
+   "sehir": "Antalya",
+   "takipci": 15000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Türk Ukraynalı Aşk evliliği kültür mizah ailesi",
+   "fiyatlar": {
+    "Reels": 15000
+   }
+  },
+  {
    "id": "23e8cd48-3edd-4956-a6ca-58537d6a48be",
    "ad": "Emirhan gün",
    "kullanici": "Emirrsilaa",
@@ -2056,6 +2261,31 @@
     "Reels": 2000,
     "Gönderi": 1000,
     "Hikâye": 500,
+    "Video": 1500
+   }
+  },
+  {
+   "id": "d40d7a2f-bc76-41df-9d8a-c172a5e910bf",
+   "ad": "Kevser tuğsuz",
+   "kullanici": "kevser_tugsuz",
+   "kategoriler": [
+    "Yaşam & Lifestyle",
+    "Eğitim",
+    "Moda & Güzellik",
+    "Fitness & Sağlık",
+    "Seyahat"
+   ],
+   "sehir": "İzmir",
+   "takipci": 13000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "28 yaşındayım ve beden eğitimi ve spor öğretmeniyim. Eşimle birlikte sosyal medyada günlük yaşantımızdan, gezilerimizden, keşfettiğimiz mekânlardan ve deneyimlerimizden paylaşımlar yapıyoruz.\n\nSporu ve aktif yaşamı seviyor, hayatın içinden samimi ve doğal içerikler üretmeyi önemsiyoruz. Yeni markalar ve ürünler keşfetmekten, deneyimlerimizi takipçilerimizle paylaşmaktan keyif alıyoruz.\n\nMarkaların",
+   "fiyatlar": {
+    "Reels": 1500,
+    "Gönderi": 1000,
+    "Hikâye": 250,
     "Video": 1500
    }
   },
@@ -2198,6 +2428,27 @@
    }
   },
   {
+   "id": "55877781-c73f-4f65-93b4-89dfad46fc91",
+   "ad": "Mikail çelik",
+   "kullanici": "Mikaillcelik",
+   "kategoriler": [
+    "Gaming"
+   ],
+   "sehir": "Manisa",
+   "takipci": 13000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "12,500 takipçili Instagram hesabım vardır Futbol içeriği üretiyorum Fenerbahçe hesabı olarak",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 600,
+    "Hikâye": 400,
+    "Video": 1200
+   }
+  },
+  {
    "id": "70d8227c-0b9c-43b4-89fa-651c3fbb5fef",
    "ad": "Nuri Demir",
    "kullanici": "nuridemir",
@@ -2211,7 +2462,7 @@
     "Instagram"
    ],
    "dogrulanmis": true,
-   "hakkinda": "İnstagramda nuridemir5948 kullanıcı adıyla karikatür tarzında mizahi içerikler üretiyorum. 12200 organik takipçim var. Son 30 günlük paylaşımlarımın izlenme sayısı 5,5 milyondur. Etkileşim oranım yüksektir. Markaları mizah içerikli karikatürlerin içine uygun şekilde yerleştirerek ürünün milyonlarca kişiye tanıtılmasında işbirliği yapabileceğimizi düşünüyorum. Kolaylıklar ve başarılar dilerim.",
+   "hakkinda": "İnstagramda nuridemir5948 kullanıcı adıyla karikatür tarzında mizahi içerikler üretiyorum. 12500 organik takipçim var. Son 30 günlük paylaşımlarımın izlenme sayısı 5 milyondur. Etkileşim oranım yüksektir. Markaları mizah içerikli karikatürlerin içine uygun şekilde yerleştirerek ürünün milyonlarca kişiye tanıtılmasında işbirliği yapabileceğimizi düşünüyorum. Kolaylıklar ve başarılar dilerim.",
    "fiyatlar": {
     "Reels": 1200,
     "Gönderi": 500,
@@ -2314,26 +2565,6 @@
    }
   },
   {
-   "id": "e470600c-56dd-4a71-96e4-b5d692b469f1",
-   "ad": "İrem aydemir",
-   "kullanici": "İrem",
-   "kategoriler": [
-    "Yaşam & Lifestyle",
-    "Seyahat",
-    "Yemek & Mutfak",
-    "Moda & Güzellik",
-    "Fitness & Sağlık"
-   ],
-   "sehir": "Kocaeli",
-   "takipci": 11000,
-   "platform": [
-    "Instagram"
-   ],
-   "dogrulanmis": true,
-   "hakkinda": "Güzellik, kişisel bakım, günlük yaşam ve keyifli keşifler üzerine samimi içerikler üretiyorum. ✨ @blogglojii 'de hayatın içinden anları, deneyimlerimi ve önerilerimi paylaşıyorum. İçeriklerime göz atmayı unutmayın! 🤎",
-   "fiyatlar": {}
-  },
-  {
    "id": "09a7b3f3-46be-439b-ba28-1de51842bce8",
    "ad": "Beyza özkan",
    "kullanici": "Beyzaozkantravel",
@@ -2356,6 +2587,29 @@
    "dogrulanmis": false,
    "hakkinda": "İzmir, Kuşadası ve Aydın başta olmak üzere gezi, otel, mekân, alışveriş ve yaşam içerikleri üretiyorum. takipçimle keşfedilmeye değer yerleri, uygun fiyatlı seçenekleri ve gerçek deneyimlerimi samimi ve şeffaf bir dille paylaşıyorum. Yerel ve ulusal markalarla yaratıcı, etkili ve uzun soluklu iş birlikleri yapmayı hedefliyorum.",
    "fiyatlar": {}
+  },
+  {
+   "id": "800da00b-b55f-43c0-93f6-6955286886c4",
+   "ad": "Cigdem Argan",
+   "kullanici": "cigdemtoo40",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle",
+    "Yemek & Mutfak"
+   ],
+   "sehir": "",
+   "takipci": 11000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Instagramda @cigdemtoo40 profilinde Afgan esim ile birlikte komik,eglenceli cesitli videolar üretiyoruz. Suan 10 bin üzeri takipcim var büyümek istiyorum takipci yükseltmek istiyorum.\n\nAyrica Storylerde ürün tanitimi, pr paketlerde tanitiyorum.",
+   "fiyatlar": {
+    "Reels": 50,
+    "Gönderi": 100,
+    "Hikâye": 10,
+    "Video": 100
+   }
   },
   {
    "id": "858b6916-6f3c-4196-9b91-45f96f4af041",
@@ -2755,6 +3009,29 @@
    }
   },
   {
+   "id": "91e14594-d1b7-4ae5-b0dc-d29ed52b7986",
+   "ad": "Nermin Ermiş",
+   "kullanici": "nermin_kesfediyor",
+   "kategoriler": [
+    "Yaşam & Lifestyle",
+    "Yemek & Mutfak",
+    "Moda & Güzellik"
+   ],
+   "sehir": "Adana",
+   "takipci": 9000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Merhaba 🌸 Ben Nermin, Instagram’da yemek tarifleri, yeni lezzet keşifleri, kozmetik, cilt bakımı ve günlük yaşam ürünleri üzerine içerikler üretiyorum.\n\nÜrünleri doğal ve samimi bir şekilde tanıtarak takipçilerimle deneyimlerimi paylaşmayı seviyorum. Hem mutfak hem de güzellik ve bakım alanlarında markalarla güzel iş birlikleri yapmayı hedefliyorum.\n\nMarkanızın ürünlerini deneyimleyerek özenli, d",
+   "fiyatlar": {
+    "Reels": 500,
+    "Gönderi": 250,
+    "Hikâye": 400,
+    "Video": 600
+   }
+  },
+  {
    "id": "f21a4fe6-e685-4dd2-abfb-51a1d564a1b5",
    "ad": "Nika Ören",
    "kullanici": "Nikaorenn",
@@ -2798,29 +3075,6 @@
     "Reels": 2000,
     "Gönderi": 1000,
     "Hikâye": 750
-   }
-  },
-  {
-   "id": "91e14594-d1b7-4ae5-b0dc-d29ed52b7986",
-   "ad": "Nermin Ermiş",
-   "kullanici": "nermin_kesfediyor",
-   "kategoriler": [
-    "Yaşam & Lifestyle",
-    "Yemek & Mutfak",
-    "Moda & Güzellik"
-   ],
-   "sehir": "Adana",
-   "takipci": 8000,
-   "platform": [
-    "Instagram"
-   ],
-   "dogrulanmis": true,
-   "hakkinda": "Merhaba 🌸 Ben Nermin, Instagram’da yemek tarifleri, yeni lezzet keşifleri, kozmetik, cilt bakımı ve günlük yaşam ürünleri üzerine içerikler üretiyorum.\n\nÜrünleri doğal ve samimi bir şekilde tanıtarak takipçilerimle deneyimlerimi paylaşmayı seviyorum. Hem mutfak hem de güzellik ve bakım alanlarında markalarla güzel iş birlikleri yapmayı hedefliyorum.\n\nMarkanızın ürünlerini deneyimleyerek özenli, d",
-   "fiyatlar": {
-    "Reels": 500,
-    "Gönderi": 250,
-    "Hikâye": 400,
-    "Video": 600
    }
   },
   {
@@ -2912,6 +3166,30 @@
     "Gönderi": 500,
     "Hikâye": 1000,
     "Video": 1000
+   }
+  },
+  {
+   "id": "c2bbafe0-da64-447c-b0ee-ac8228336e7c",
+   "ad": "Burcu aydın",
+   "kullanici": "burcunun_blloqu",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yemek & Mutfak",
+    "Yaşam & Lifestyle",
+    "Anne & Çocuk"
+   ],
+   "sehir": "Çanakkale",
+   "takipci": 7000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Ben Burcu. Instagram’da içerikler üretiyorum.\nSayfanızla uyumlu bir iş birliği gerçekleştirebileceğimizi düşünüyorum.\nTalebiniz doğrultusunda; reels, post ve story içerikleriyle markanıza özel, doğal ve güvenilir paylaşımlar hazırlayabilirim.\nDetayları konuşmaktan memnuniyet duyarım.\nGeri dönüşünüzü beklerim",
+   "fiyatlar": {
+    "Reels": 5000,
+    "Gönderi": 2000,
+    "Hikâye": 1000,
+    "Video": 5000
    }
   },
   {
@@ -3014,6 +3292,33 @@
    }
   },
   {
+   "id": "89552ae6-9167-4edb-b60c-1a4f942f1267",
+   "ad": "Duygu Geridekalmaz",
+   "kullanici": "\"ÖZEL ANNE\"",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yemek & Mutfak",
+    "Anne & Çocuk",
+    "Teknoloji",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 7000,
+   "platform": [
+    "Instagram",
+    "YouTube",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Selam, ben Özel Anne (@_ozelanne). İstanbul'da yaşayan bir dijital içerik üreticisiyim.\nSosyal medya hesaplarımda tesettür moda, anne-çocuk, ev rutinleri ve günlük yaşam üzerine samimi paylaşımlar yaparken; aynı zamanda eğlenceli, komik içerikler ve dublaj videolarıyla takipçilerimle yüksek etkileşimli, sıcak bir bağ kuruyorum.\nBunun yanı sıra ev yaşamı, market alışverişi, teknoloji, makyaj ve kiş",
+   "fiyatlar": {
+    "Reels": 1,
+    "Gönderi": 1,
+    "Hikâye": 1,
+    "Video": 1
+   }
+  },
+  {
    "id": "5b3ef0e9-2aab-4441-993f-9983d13f4a0c",
    "ad": "Ayşegül Altunbulak",
    "kullanici": "aysegul.altnblk",
@@ -3057,6 +3362,24 @@
     "Hikâye": 2000,
     "Video": 7000
    }
+  },
+  {
+   "id": "17d39ef6-f8b9-4536-9e4c-8a9608cebaa7",
+   "ad": "Mislina Ülviye Bozdaş",
+   "kullanici": "Hanımefendi İşleri",
+   "kategoriler": [
+    "Anne & Çocuk",
+    "Yemek & Mutfak",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Hakkari",
+   "takipci": 6000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben günlük yaşam, ev düzeni, temizlik, kahve, yemek ve anne-çocuk kategorilerinde doğal içerikler üreten bir içerik üreticisiyim.\n\nInstagram’da 6.400 kişilik bir kitleye sahibim. Samimi, güven veren ve gerçek yaşamdan kesitler sunan içerikler hazırlıyorum.\n\nMarkalarla uzun vadeli, güvenilir ve karşılıklı fayda sağlayan iş birlikleri yapmak istiyorum.",
+   "fiyatlar": {}
   },
   {
    "id": "3a1c963b-aae4-4743-99ca-3fe2f10a022a",
@@ -3365,6 +3688,27 @@
    "fiyatlar": {}
   },
   {
+   "id": "4b1aad9c-4fae-4bdb-be5b-bd9a7e38cd8b",
+   "ad": "Nihal Korhan",
+   "kullanici": "terapimlezzet",
+   "kategoriler": [
+    "Yemek & Mutfak"
+   ],
+   "sehir": "Tekirdağ",
+   "takipci": 5000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Absürt ve de deneysel ekmeklerimi ekşi mayalı yaparak, içeriklerimi takipçilerimle paylaşıyorum.",
+   "fiyatlar": {
+    "Reels": 2000,
+    "Gönderi": 2000,
+    "Hikâye": 500,
+    "Video": 2000
+   }
+  },
+  {
    "id": "afdf1fa6-50f2-4447-930a-701ed0d1e2f4",
    "ad": "Aleyna Yalkın",
    "kullanici": "aleynaasblog",
@@ -3430,6 +3774,27 @@
     "Gönderi": 5000,
     "Hikâye": 2000,
     "Video": 5000
+   }
+  },
+  {
+   "id": "4f912e08-b044-4b6e-9fb7-6ec9555a304b",
+   "ad": "Melike Fayık",
+   "kullanici": "meliizade",
+   "kategoriler": [
+    "Yemek & Mutfak",
+    "Anne & Çocuk",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Ankara",
+   "takipci": 5000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Anne bebek üzerine samimi doğal günlük vlog tarzı içerikler çekiyorum ayrıca ek gıda ve uyku problemleriyle alakalıda birebir sohbetli içeriklere de yer veriyorum",
+   "fiyatlar": {
+    "Gönderi": 2000,
+    "Hikâye": 500
    }
   },
   {
@@ -3544,6 +3909,29 @@
    }
   },
   {
+   "id": "252d1eb8-9b80-40e3-a86b-e252a735da3f",
+   "ad": "gamze ünlü",
+   "kullanici": "therareritual",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Zonguldak",
+   "takipci": 5000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Ben The Rare Ritual içerik üreticisi Gamze. Güzellik ve kişisel bakım alanında, ürün deneyimini ön plana çıkaran doğal ve estetik içerikler çekiyorum.",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 750,
+    "Hikâye": 750,
+    "Video": 1000
+   }
+  },
+  {
    "id": "d216bcb0-23d6-48c4-995b-9b839910c865",
    "ad": "Zuleyha Kilincarslan",
    "kullanici": "Gurbette_1_Zuleyha",
@@ -3653,6 +4041,26 @@
    }
   },
   {
+   "id": "2fc0324d-a602-4e6f-be4d-31821925621d",
+   "ad": "Nurcanan töremiş",
+   "kullanici": "dnztasarimdekorasyon",
+   "kategoriler": [
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "İzmir",
+   "takipci": 4000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "40 yaşında evli ve 1 çocuk annesiyim. Özel sektörden ayrılıp hem duvar tabağı hem tablo yaptığım sayfamı kurdum ve bu alanda büyümek kendimi geliştirmek istiyorum",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 1000,
+    "Hikâye": 500
+   }
+  },
+  {
    "id": "1d2588d2-b6b6-4ff3-bebb-36aa3a334d85",
    "ad": "Pınar Özkan",
    "kullanici": "gezgorpinar",
@@ -3682,30 +4090,6 @@
     "Gönderi": 1000,
     "Hikâye": 500,
     "Video": 1500
-   }
-  },
-  {
-   "id": "414be916-aa94-41cd-8185-0216af6802b9",
-   "ad": "Özge onatca",
-   "kullanici": "Ozgeonatca",
-   "kategoriler": [
-    "Moda & Güzellik",
-    "Fitness & Sağlık",
-    "Seyahat",
-    "Yaşam & Lifestyle"
-   ],
-   "sehir": "İstanbul",
-   "takipci": 4000,
-   "platform": [
-    "TikTok"
-   ],
-   "dogrulanmis": false,
-   "hakkinda": "24 yaşındayım. İstanbulda yaşıyorum. Tiktok içerik üreticisiyim. Freelance modellik yapıyorum.",
-   "fiyatlar": {
-    "Reels": 12000,
-    "Gönderi": 8000,
-    "Hikâye": 3000,
-    "Video": 13000
    }
   },
   {
@@ -3887,6 +4271,30 @@
    "fiyatlar": {}
   },
   {
+   "id": "1f6d6867-e9eb-4ad3-ae3e-c4e68c2007b9",
+   "ad": "Semanur Turukalan",
+   "kullanici": "semanurryildirim",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yemek & Mutfak",
+    "Yaşam & Lifestyle",
+    "Anne & Çocuk"
+   ],
+   "sehir": "Adana",
+   "takipci": 4000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Ben @semanurryildirim Instagram hesabında günlük yaşam, anne-çocuk, güzellik ve lifestyle alanlarında içerikler üretiyorum.\nTakipçilerimle doğal, samimi ve etkileşim odaklı içerikler paylaşıyorum.",
+   "fiyatlar": {
+    "Reels": 3000,
+    "Gönderi": 2500,
+    "Hikâye": 1000,
+    "Video": 2000
+   }
+  },
+  {
    "id": "619f7e2d-8773-4886-b665-b01befe34caf",
    "ad": "Çağrı Acar",
    "kullanici": "cagriacar",
@@ -3950,6 +4358,34 @@
    }
   },
   {
+   "id": "ce0f870c-2caa-4c8e-8c42-16cc23193e52",
+   "ad": "Tahire",
+   "kullanici": "Aliyeva Haşimov",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yemek & Mutfak",
+    "Seyahat",
+    "Yaşam & Lifestyle",
+    "Eğitim",
+    "Anne & Çocuk",
+    "Otomotiv"
+   ],
+   "sehir": "Antalya",
+   "takipci": 4000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Genç enerjik bir anne",
+   "fiyatlar": {
+    "Reels": 2000,
+    "Gönderi": 2000,
+    "Hikâye": 500,
+    "Video": 2000
+   }
+  },
+  {
    "id": "b7ea6bb6-293e-4740-b9cc-73a540aadd47",
    "ad": "Muhammet gençtanır",
    "kullanici": "muhammetgnc2",
@@ -3974,7 +4410,7 @@
   {
    "id": "a93a6e04-9960-44f4-8b71-7aa4b219e580",
    "ad": "Khawla sadok",
-   "kullanici": "Aylayeder",
+   "kullanici": "ayla_yeder",
    "kategoriler": [
     "Yemek & Mutfak",
     "Moda & Güzellik",
@@ -3985,12 +4421,13 @@
    "platform": [
     "Instagram"
    ],
-   "dogrulanmis": false,
-   "hakkinda": "\"Merhaba Ankara'da yaşayan bir lifestyle ve içerik üreticisiyim. Instagram'da günlük yaşam, ev dekorasyonu, estetik yaşam tarzı, yemek tarifleri ve ürün incelemeleri üzerine paylaşımlar yapıyorum. Markalarla uzun soluklu ve yaratıcı iş birlikleri yapmaktan mutluluk duyuyorum.",
+   "dogrulanmis": true,
+   "hakkinda": "\"Merhaba Ankara'da yaşayan bir lifestyle ve içerik üreticisiyim. Instagram'da günlük yaşam, ev dekorasyonu, estetik yaşam tarzı, yemek tarifleri ve ürün incelemeleri üzerine paylaşımlar yapıyorum. Markalarla uzun soluklu ve yaratıcı iş birlikleri yapmaktan mutluluk duyuyorum.\nBen yabancıyım ve Türkçe konuşmayı da iyi biliyorum.",
    "fiyatlar": {
-    "Reels": 1000000,
-    "Gönderi": 15000,
-    "Hikâye": 29000
+    "Reels": 5000,
+    "Gönderi": 3000,
+    "Hikâye": 2000,
+    "Video": 7500
    }
   },
   {
@@ -4076,6 +4513,43 @@
    }
   },
   {
+   "id": "d950347c-52a5-4e33-b033-9f0b0c17c8c7",
+   "ad": "Ebru Duman",
+   "kullanici": "ebruduman",
+   "kategoriler": [
+    "Yemek & Mutfak"
+   ],
+   "sehir": "Kocaeli",
+   "takipci": 3000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba 🌸\n\nBen @ebruudumn Instagram hesabında Karadeniz yöresel yemekleri, mutfak ve günlük yaşam içerikleri üretiyorum.\n\n3.243 takipçim bulunuyor. Son 30 günde 253 binin üzerinde görüntüleme elde ettim. Bazı Reels videolarım 90 binin üzerinde izlendi.\n\nMarkanızla ücretli Reels ve ürün gönderimi iş birliklerine açığım.\n\nİçerik tarzımın markanızla güzel bir uyum yakalayacağını düşünüyorum. İş birl",
+   "fiyatlar": {
+    "Reels": 3000,
+    "Gönderi": 1500,
+    "Hikâye": 2000,
+    "Video": 3000
+   }
+  },
+  {
+   "id": "fd3febd8-1f49-4e0d-bb11-db32c71ed646",
+   "ad": "Seval",
+   "kullanici": "Uzun şenoğlu",
+   "kategoriler": [
+    "Moda & Güzellik"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 3000,
+   "platform": [
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Güzellik uzmanıyım Tiktokta içerik üretiyorum",
+   "fiyatlar": {}
+  },
+  {
    "id": "327c0c8e-3d16-4c67-91d1-8db1a9887a67",
    "ad": "Dilara Gül",
    "kullanici": "diilasaaa",
@@ -4093,6 +4567,29 @@
    "dogrulanmis": false,
    "hakkinda": "Merhaba! Ben Dilara. 💌\n\nYaşam tarzı, mutfak, güzellik ve stil içerikleri üretiyorum. Takipçilerimle doğal ve samimi bir bağ kurmayı seviyor, kullandığım ve beğendiğim ürünleri kendi deneyimlerimle paylaşıyorum. Yaratıcı Reels içerikleri hazırlamaktan büyük keyif alıyorum ve markalarla birlikte güzel projelerde yer almayı çok isterim. 🤍",
    "fiyatlar": {}
+  },
+  {
+   "id": "c5099c28-cec6-4523-a7a7-940388ba620a",
+   "ad": "Burçin Tekin",
+   "kullanici": "burcintekinn",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle",
+    "Seyahat"
+   ],
+   "sehir": "İzmir",
+   "takipci": 3000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Merhaba! 🌸\n\nBen günlük yaşam, güzellik, bakım ve lifestyle alanlarında samimi ve doğal içerikler üreten bir içerik üreticisiyim.\n\nMarkanızın ürünlerini deneyimlemeyi, kendi tarzımla Reels ve Story içerikleri hazırlayarak takipçilerimle paylaşmayı çok isterim.\n\nPR gönderimleriniz ve içerik üreticisi iş birliği çalışmalarınız için değerlendirmeye alınmayı çok isterim.\n\nBirlikte güzel işlere imza at",
+   "fiyatlar": {
+    "Reels": 2000,
+    "Gönderi": 1200,
+    "Hikâye": 800,
+    "Video": 1500
+   }
   },
   {
    "id": "7e4ca7b7-d8d7-485b-bd3b-899c2555cf89",
@@ -4164,6 +4661,27 @@
    }
   },
   {
+   "id": "5c958af0-f813-4f66-bdda-20992528af35",
+   "ad": "Cansu Ayhan tosun",
+   "kullanici": "cansunun_yemektarifleri",
+   "kategoriler": [
+    "Yemek & Mutfak"
+   ],
+   "sehir": "Ankara",
+   "takipci": 3000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "🍽️ Yemek bir sanattır, sanatımı konuşturmalıyım.\n❤️ Mutfağımdan sofranıza uzanan denenmiş tarifler, nefis lezzetler ve bolca sevgi… sloganımla çıktım bu yola 20 günde 1 milyon üstü izleme ve 3000 üzeri takip aldım organik büyüyerek işimi dört dörtlük yaparım tekliflerinizi sunabilirsiniz.",
+   "fiyatlar": {
+    "Reels": 1,
+    "Gönderi": 1,
+    "Hikâye": 1,
+    "Video": 1
+   }
+  },
+  {
    "id": "89283e7b-db6b-4a16-91fb-87764aa400fb",
    "ad": "ÖNGÜL",
    "kullanici": "Beyza",
@@ -4210,6 +4728,27 @@
     "Gönderi": 1000,
     "Hikâye": 750,
     "Video": 1500
+   }
+  },
+  {
+   "id": "28d72fb1-9fc1-4b5f-9aa9-ae67f2abdc06",
+   "ad": "Melike özel arslan",
+   "kullanici": "ozelkoclukk",
+   "kategoriler": [
+    "Eğitim"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 3000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Melike özel Arslan , 12 yıldır Eğitim Koçluğu yapmaktayım . Bireysel çalışıyor ve sayfamı büyütmek istiyorum .",
+   "fiyatlar": {
+    "Reels": 200,
+    "Gönderi": 100,
+    "Hikâye": 100,
+    "Video": 200
    }
   },
   {
@@ -4384,6 +4923,53 @@
    }
   },
   {
+   "id": "d971be1d-3c37-4fef-8a37-77a4babd3142",
+   "ad": "Rabia Kapancı Oytun",
+   "kullanici": "rabiakpncpytn",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yemek & Mutfak",
+    "Yaşam & Lifestyle",
+    "Anne & Çocuk",
+    "Gaming"
+   ],
+   "sehir": "Denizli",
+   "takipci": 2000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Son iki aydır influencer sektöründeyim samimi ve doğal içerikler üretmeyi seviyorum ve sizinle çalışmaktan keyif duyarım",
+   "fiyatlar": {
+    "Reels": 800,
+    "Gönderi": 500,
+    "Hikâye": 300,
+    "Video": 1000
+   }
+  },
+  {
+   "id": "0d0ccd5f-c610-4e7b-8f47-5a45220b551e",
+   "ad": "Cansu Aygün",
+   "kullanici": "Cansuaygun2000",
+   "kategoriler": [
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Ankara",
+   "takipci": 2000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "26 yaşındayım bu iş için yeni ve hevesliyim",
+   "fiyatlar": {
+    "Reels": 100,
+    "Gönderi": 100,
+    "Hikâye": 50,
+    "Video": 200
+   }
+  },
+  {
    "id": "aef8d29c-42f3-4172-b376-24e70bd0c46b",
    "ad": "Tuğçe ceylan",
    "kullanici": "Tugcecyllann",
@@ -4444,6 +5030,29 @@
    "dogrulanmis": false,
    "hakkinda": "Merhaba, ben Bahar. Lisans mezunuyum ve daha önce yaklaşık 2 yıl kurumsal iş deneyimi edindim. Şu anda bebeğimle ilgilendiğim için evden içerik üretiyorum. Fotoğraf ve video çekmeyi, estetik içerikler hazırlamayı ve yapay zekâ destekli görsel üretim araçlarını kullanmayı seviyorum. Markaların ürünlerini doğal, güven veren ve yaratıcı bir şekilde tanıtarak hedef kitleye ulaşmasına katkı sağlamayı h",
    "fiyatlar": {}
+  },
+  {
+   "id": "4e985dfa-f6de-426d-b021-0bbf7dba134b",
+   "ad": "ILAY AMAN",
+   "kullanici": "istanbul_birdie",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle",
+    "Yemek & Mutfak"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 2000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben İlay. Istanbul Birdie hesabımda güzellik, makyaj, cilt bakımı, kişisel bakım ve günlük yaşam üzerine içerikler üretiyorum. Yeni ürünleri keşfetmeyi, deneyimlemeyi ve gerçek kullanıcı deneyimlerini samimi, yaratıcı ve estetik içeriklerle paylaşmayı seviyorum. Türkiye ve Amerika'daki yaşam deneyimimi içeriklerime yansıtarak markalarla iş birlikleri geliştirmek ve ürünlerinizi daha geniş",
+   "fiyatlar": {
+    "Reels": 2500,
+    "Gönderi": 500,
+    "Hikâye": 500,
+    "Video": 2500
+   }
   },
   {
    "id": "ca5526a4-5e88-4de2-b6e3-d67d8edf6c3b",
@@ -4509,6 +5118,76 @@
     "Gönderi": 1000,
     "Hikâye": 1000,
     "Video": 1000
+   }
+  },
+  {
+   "id": "97bb92cd-4d2f-41a2-8bd9-e9b67c1c5473",
+   "ad": "ezgi uludağ öztürk",
+   "kullanici": "ezgiyleyizz",
+   "kategoriler": [
+    "Yemek & Mutfak",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Zonguldak",
+   "takipci": 2000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "22 yasinda,7 bucuk aylik bebegimle gunluk hayatimdan kesitler paylasiyorum",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 500,
+    "Hikâye": 500,
+    "Video": 1000
+   }
+  },
+  {
+   "id": "2413e0ae-cbf0-44ae-8cb1-f7dc084e2aad",
+   "ad": "ÇALIK",
+   "kullanici": "TÜRKAN DUYGU",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Seyahat",
+    "Anne & Çocuk",
+    "Yaşam & Lifestyle",
+    "Yemek & Mutfak",
+    "Eğitim"
+   ],
+   "sehir": "Ankara",
+   "takipci": 2000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba yeni içerik üreticiyim içten ve samimi içeriklerimle sizlerleyim",
+   "fiyatlar": {
+    "Reels": 1500,
+    "Gönderi": 1000,
+    "Hikâye": 500,
+    "Video": 1500
+   }
+  },
+  {
+   "id": "5d3598b3-4187-4a15-aa4d-78b6f4cdd0d0",
+   "ad": "Metin Can Keskin",
+   "kullanici": "metinathletics",
+   "kategoriler": [
+    "Fitness & Sağlık"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 2000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben Metin. @metinathletics Instagram hesabımda spor, antrenman ve motivasyon odaklı içerikler üretiyorum.\n\nÖzgün ve dikkat çekici Reels videolarımla geniş kitlelere ulaşmayı hedefliyorum.\n\nSpor giyim, spor ekipmanları, sağlıklı yaşam ve fitness alanındaki markalarla iş birliklerine açığım.\n\nMarkalara özel yaratıcı reklam videoları, sponsorlu Reels, Story ve ürün tanıtım içerikleri hazırla",
+   "fiyatlar": {
+    "Reels": 2000,
+    "Gönderi": 1000,
+    "Hikâye": 250,
+    "Video": 2000
    }
   },
   {
@@ -4703,6 +5382,56 @@
    "fiyatlar": {}
   },
   {
+   "id": "21967242-17f5-4a19-a921-0e97fff6bd0a",
+   "ad": "Kübra Çiçekliyer",
+   "kullanici": "kendiimeait",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Seyahat",
+    "Yaşam & Lifestyle",
+    "Yemek & Mutfak"
+   ],
+   "sehir": "Bursa",
+   "takipci": 2000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben Kübra! ✨ Vize danışmanlığı alanında çalışıyorum. İş hayatımdan, günlük rutinlerimden ve deneyimlerimden içerikler üretiyorum. Sosyal medyada güncel akımları takip etmeyi, yaratıcı fikirleri kendi tarzımla buluşturmayı seviyorum. Vize dünyasını biraz eğlence, biraz bilgi ve bolca samimiyetle paylaşmayı hedefliyorum. 🤍",
+   "fiyatlar": {}
+  },
+  {
+   "id": "d01fbdee-8abe-4aef-8f7c-c7cd6f696e98",
+   "ad": "Songül Aker",
+   "kullanici": "hayatın_icinden_notlar38",
+   "kategoriler": [
+    "Anne & Çocuk",
+    "Yaşam & Lifestyle",
+    "Seyahat",
+    "Moda & Güzellik",
+    "Yemek & Mutfak",
+    "Teknoloji",
+    "Fitness & Sağlık",
+    "Gaming",
+    "Otomotiv"
+   ],
+   "sehir": "Ankara",
+   "takipci": 2000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Günlük yaşam, yemek teknoloji, anne çocuk alanında özgün ve trend odaklı videolar reels ve TikTok üreten bir içerik üreticisiyim çoğunlukla kadın 25 yaş üstü bayanlar dan oluşan sadık bir kitleye hitap ediyorum ürünlerinizi sıkıcı reklam diliminden uzak günlük hayatın doğal bir parçası gibi kurgulayarak satış ve marka bilinirliği hedeflerinize doğrudan katkı sağlayabilirim",
+   "fiyatlar": {
+    "Reels": 750,
+    "Gönderi": 500,
+    "Hikâye": 200,
+    "Video": 500
+   }
+  },
+  {
    "id": "8a95a78c-1ab7-4e5a-923c-edf1ea9af701",
    "ad": "Enes Deniz",
    "kullanici": "Enesdeniz.tr",
@@ -4806,6 +5535,27 @@
    "fiyatlar": {}
   },
   {
+   "id": "32b0355c-9eb8-4c5f-9311-cb3cf91b5f49",
+   "ad": "Hava",
+   "kullanici": "Hava_li_patikler",
+   "kategoriler": [
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 2000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "42 yaşında kendi el işlerini yapan ve reklam alan bir influencer whatsapp ta 15 bine yakın takipçim var",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 500,
+    "Hikâye": 250,
+    "Video": 2000
+   }
+  },
+  {
    "id": "540710bd-db49-491c-9fea-6778350fded0",
    "ad": "Sümeyye Boztepe",
    "kullanici": "sumeyyeilemoderngunce",
@@ -4846,6 +5596,29 @@
     "Reels": 600,
     "Gönderi": 200,
     "Hikâye": 200,
+    "Video": 1000
+   }
+  },
+  {
+   "id": "0f456ef2-5bdf-4757-87d1-4683d0f818c0",
+   "ad": "Elif hazal karabulut",
+   "kullanici": "Elifhazall__",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle",
+    "Anne & Çocuk"
+   ],
+   "sehir": "Elazığ",
+   "takipci": 2000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Sosyal medyada kendi tarzımı ve enerjimi yansıtarak annelik, moda, alışveriş ve günlük yaşam üzerine özgün içerikler üretiyorum. İçerik üretmekten, yeni trendleri keşfetmekten ve takipçilerimle samimi bir bağ kurmaktan büyük keyif alıyorum.\n\nOrganik olarak büyüyen Instagram hesabımda 700 bin izlenmeye ulaşan bir içeriğim bulunuyor. Son paylaştığım Reels videolarım 22 bin ve 70 bin izlenmeye ulaşır",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 1000,
+    "Hikâye": 1000,
     "Video": 1000
    }
   },
@@ -4988,6 +5761,50 @@
    }
   },
   {
+   "id": "3d93467b-14a8-42df-bdaf-9c4437240c07",
+   "ad": "Büşra Ülker",
+   "kullanici": "bsraayvaz",
+   "kategoriler": [
+    "Anne & Çocuk"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 1000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "27 yaşında anne,ve içerik üreticisiyim. Annelik, günlük yaşam ve ürün deneyimi üzerine samimi ve estetik içerikler üretiyorum.",
+   "fiyatlar": {
+    "Reels": 1500,
+    "Gönderi": 2000,
+    "Hikâye": 500
+   }
+  },
+  {
+   "id": "37f58d5d-9002-4f1d-ad7a-8d745ce9cb99",
+   "ad": "Ece İyigün",
+   "kullanici": "eceiyign",
+   "kategoriler": [
+    "Fitness & Sağlık",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 1000,
+   "platform": [
+    "Instagram",
+    "YouTube"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "10senedir aktif olarak bodybuilding ve powerlifting antrenmanları yapıyorum. Ayrıca antrenör ve beden eğitimi öğretmeniyim. Antrenman videoları ve günlük yaşantımı aktif olarak Instagramda paylaşıyorum.",
+   "fiyatlar": {
+    "Reels": 3000,
+    "Gönderi": 2000,
+    "Hikâye": 1000,
+    "Video": 5000
+   }
+  },
+  {
    "id": "4aa35169-45b4-4099-9c23-8e36192abb21",
    "ad": "Sümeyra yılmaz",
    "kullanici": "wielshome",
@@ -5010,6 +5827,29 @@
     "Gönderi": 10000,
     "Hikâye": 2000,
     "Video": 20000
+   }
+  },
+  {
+   "id": "567a5565-2a37-46ed-bbef-53a038e4ff71",
+   "ad": "Büşra Nur Şimşek",
+   "kullanici": "busranurrr_blog",
+   "kategoriler": [
+    "Anne & Çocuk",
+    "Yemek & Mutfak",
+    "Moda & Güzellik"
+   ],
+   "sehir": "Antalya",
+   "takipci": 1000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba. Antalya da yaşıyorum. Ve sayfamı büyütmek istiyorum. Ve yeni tecrübeler kazanmak istiyorum.",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 500,
+    "Hikâye": 500,
+    "Video": 1000
    }
   },
   {
@@ -5197,6 +6037,31 @@
    }
   },
   {
+   "id": "02774172-3bf1-4047-8380-de6763fb074e",
+   "ad": "Şemşat Soltanova",
+   "kullanici": "ssoltanova_",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yemek & Mutfak",
+    "Yaşam & Lifestyle",
+    "Anne & Çocuk",
+    "Seyahat"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 1000,
+   "platform": [
+    "Instagram",
+    "YouTube"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba,\n\nBen Şemşat. Instagram hesabımda günlük yaşam, anne & lifestyle, ev yaşamı ve kişisel bakım üzerine içerikler üretiyorum.\n\nMarkanızın ürünlerini kendi içerik tarzımla buluşturarak doğal ve özgün tanıtımlar hazırlamak isterim.\n\nÜrün deneyimi, PR gönderimi ve uzun süreli marka iş birliklerine açığım.\n\nİş birliği için değerlendirilmek isterim.",
+   "fiyatlar": {
+    "Reels": 1500,
+    "Gönderi": 1000,
+    "Hikâye": 500
+   }
+  },
+  {
    "id": "8856a391-f194-414c-aa5a-c8ca06449c60",
    "ad": "Bengü Süeda Yılmaz",
    "kullanici": "sueda.core",
@@ -5215,6 +6080,30 @@
     "Gönderi": 500,
     "Hikâye": 250,
     "Video": 600
+   }
+  },
+  {
+   "id": "3cad251b-e20e-478f-af6f-2880317edd6c",
+   "ad": "Büşra Bilecan",
+   "kullanici": "Dyt.busrabilecan",
+   "kategoriler": [
+    "Yemek & Mutfak",
+    "Fitness & Sağlık",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Gaziantep",
+   "takipci": 1000,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben Diyetisyen Büşra Bilecan. \n\nInstagram hesabımda sağlıklı beslenme, pratik ve dengeli tarifler, sürdürülebilir beslenme alışkanlıkları üzerine içerikler üretiyorum.\n\n1.000’in üzerinde gerçek ve organik takipçim bulunuyor. Hikâyelerim ortalama 150–180 görüntülenmeye ulaşıyor.\n100 binin üzerinde izlenen reels videom var.\n\nTakipçilerime güvenilir, faydalı ve günlük yaşamda uygulanabilir ö",
+   "fiyatlar": {
+    "Reels": 500,
+    "Gönderi": 300,
+    "Hikâye": 200,
+    "Video": 400
    }
   },
   {
@@ -5258,10 +6147,31 @@
    "dogrulanmis": true,
    "hakkinda": "Anne - kız videoları, mizah , el emeği ürünlerimle alakalı içerikler hazırlıyorum. Yeni şeyler denemeyi, insanlarla paylaşmayı seviyorum",
    "fiyatlar": {
-    "Reels": 2500,
-    "Gönderi": 1500,
-    "Hikâye": 1000,
-    "Video": 1500
+    "Reels": 500,
+    "Gönderi": 500,
+    "Hikâye": 150,
+    "Video": 250
+   }
+  },
+  {
+   "id": "88796620-4e1f-4200-bde5-306adfbe8aa8",
+   "ad": "Evrim çintemur",
+   "kullanici": "Minikhane_life",
+   "kategoriler": [
+    "Anne & Çocuk"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 1000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "İki çocuk annesi ve içerik üreticisiyim. Sayfamda anne-çocuk, günlük yaşam, ev rutinleri ve kişisel bakım üzerine doğal ve samimi içerikler paylaşıyorum. Takipçilerimle gerçek deneyimlerimi paylaşmayı ve markalarla yaratıcı, güvenilir iş birlikleri oluşturmayı hedefliyorum.",
+   "fiyatlar": {
+    "Reels": 500,
+    "Gönderi": 300,
+    "Hikâye": 150,
+    "Video": 400
    }
   },
   {
@@ -5475,6 +6385,26 @@
    }
   },
   {
+   "id": "c2a20364-6015-414a-b83b-e121cf1ef0b1",
+   "ad": "İlayda Nur Polat",
+   "kullanici": "İlaydanurpolatt",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yemek & Mutfak",
+    "Seyahat",
+    "Yaşam & Lifestyle",
+    "Teknoloji"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 1000,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Ev yaşamı, mutfak, yemek tarifleri, temizlik ve dekorasyon alanlarında içerikler üretiyorum. Günlük hayatı kolaylaştıran pratik bilgiler, ürün deneyimleri ve samimi öneriler paylaşıyorum.",
+   "fiyatlar": {}
+  },
+  {
    "id": "9c8e7530-2b4a-4689-84ae-8f65b6778584",
    "ad": "BETÜL GÜRBÜZ",
    "kullanici": "aslansmoments",
@@ -5604,6 +6534,55 @@
    }
   },
   {
+   "id": "3a0194d1-816c-4351-a68b-77997c4654e8",
+   "ad": "Beyza KURU",
+   "kullanici": "beyzakuru",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Fitness & Sağlık",
+    "Seyahat",
+    "Yaşam & Lifestyle",
+    "Eğitim",
+    "Teknoloji",
+    "Yemek & Mutfak"
+   ],
+   "sehir": "Trabzon",
+   "takipci": 766,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben Beyza KURU. İçmimarım ve aynı zamanda görsel iletişim tasarımı öğrencisiyim. Estetik, tasarım ve yaratıcılığı günlük yaşamla buluşturmayı seviyorum.\n\nGüzellik, kişisel bakım, moda, lifestyle, dekorasyon ve ürün deneyimleme alanlarında özgün, samimi ve estetik odaklı içerikler üretmeyi hedefliyorum.\n\nMesleki bilgi birikimimi, görsel tasarım yetkinliklerimi ve yaratıcı bakış açımı içeri",
+   "fiyatlar": {
+    "Reels": 5000,
+    "Gönderi": 3000,
+    "Hikâye": 2000,
+    "Video": 7000
+   }
+  },
+  {
+   "id": "6469105e-0929-4042-b295-6a33bf14b371",
+   "ad": "Burcu Taçyıldız",
+   "kullanici": "b.tacyildizz",
+   "kategoriler": [
+    "Yemek & Mutfak"
+   ],
+   "sehir": "İzmir",
+   "takipci": 729,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba! Ben Burcu. Instagram hesabımda pratik ve lezzetli yemek tarifleri, hamur işleri, tatlılar ve günlük yaşamımdan samimi paylaşımlar yapıyorum.\n\nİçeriklerimde doğal anlatıma, kaliteli görsellere ve takipçilerimle sıcak bir iletişim kurmaya önem veriyorum. Yeni tarifler denemeyi, ürünleri deneyimlemeyi ve deneyimlerimi içtenlikle paylaşmayı seviyorum.\n\nMarkalarla güvene dayalı, yaratıcı ve uz",
+   "fiyatlar": {
+    "Reels": 750,
+    "Gönderi": 500,
+    "Hikâye": 250,
+    "Video": 750
+   }
+  },
+  {
    "id": "45873208-d618-44cf-a4d5-553585414a47",
    "ad": "Nurozk",
    "kullanici": "_rutinella_",
@@ -5692,6 +6671,30 @@
    }
   },
   {
+   "id": "0c662272-4bde-4b29-9901-20304af4cb97",
+   "ad": "Sıla Yeşilyurt",
+   "kullanici": "silaylagelisim",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle",
+    "Eğitim",
+    "Anne & Çocuk"
+   ],
+   "sehir": "Trabzon",
+   "takipci": 617,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "İstanbul Üniversitesi Çocuk Gelişimi mezunuyum. Sosyal medya hesabımda çocuk gelişimi, ebeveynlik ve kişisel gelişim üzerine bilgilendirici, yaratıcı ve günlük yaşamla bağlantılı içerikler üretiyorum. Samimi, enerjik ve doğal anlatım tarzımla takipçilerime fayda sağlamayı hedefliyorum. İçeriklerimle uyumlu markalarla yaratıcı ve güvene dayalı iş birlikleri yapmaya açığım.",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 500,
+    "Hikâye": 250,
+    "Video": 1250
+   }
+  },
+  {
    "id": "0c565153-a2a0-4903-b63b-6b45160d36fa",
    "ad": "Kader çinar",
    "kullanici": "kaderar24",
@@ -5764,27 +6767,28 @@
    }
   },
   {
-   "id": "0c662272-4bde-4b29-9901-20304af4cb97",
-   "ad": "Sıla Yeşilyurt",
-   "kullanici": "silaylagelisim",
+   "id": "44ca1877-07f0-42a6-b33c-9b2d51ee7668",
+   "ad": "Ece kiracı",
+   "kullanici": "Meselayani",
    "kategoriler": [
-    "Moda & Güzellik",
     "Yaşam & Lifestyle",
-    "Eğitim",
+    "Yemek & Mutfak",
+    "Moda & Güzellik",
     "Anne & Çocuk"
    ],
-   "sehir": "Trabzon",
+   "sehir": "Bursa",
    "takipci": 580,
    "platform": [
-    "Instagram"
+    "Instagram",
+    "YouTube"
    ],
-   "dogrulanmis": true,
-   "hakkinda": "İstanbul Üniversitesi Çocuk Gelişimi mezunuyum. Sosyal medya hesabımda çocuk gelişimi, ebeveynlik ve kişisel gelişim üzerine bilgilendirici, yaratıcı ve günlük yaşamla bağlantılı içerikler üretiyorum. Samimi, enerjik ve doğal anlatım tarzımla takipçilerime fayda sağlamayı hedefliyorum. İçeriklerimle uyumlu markalarla yaratıcı ve güvene dayalı iş birlikleri yapmaya açığım.",
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba! Ben Mesela Yani içerik üreticisiyim. ✨\n\nAilemle birlikte günlük yaşamdan, eğlenceli anlardan, aile vloglarından ve deneyimlediğimiz ürünlerden oluşan samimi ve yaratıcı içerikler üretiyorum.\n\nAmacım, markaların ürün ve hizmetlerini yalnızca tanıtmak değil; doğal, güven veren ve izleyiciyle bağ kuran içeriklerle buluşturmak.\n\nUGC (Kullanıcı Tarafından Oluşturulan İçerik) ve influencer iş b",
    "fiyatlar": {
-    "Reels": 1000,
-    "Gönderi": 500,
-    "Hikâye": 250,
-    "Video": 1250
+    "Reels": 1500,
+    "Gönderi": 1000,
+    "Hikâye": 400,
+    "Video": 2500
    }
   },
   {
@@ -5831,6 +6835,30 @@
     "Gönderi": 4000,
     "Hikâye": 3000,
     "Video": 7000
+   }
+  },
+  {
+   "id": "4b439d9c-828d-4a17-90f4-88d5e64c61ca",
+   "ad": "Damla turhan",
+   "kullanici": "damlaturhann0",
+   "kategoriler": [
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle",
+    "Anne & Çocuk"
+   ],
+   "sehir": "Malatya",
+   "takipci": 567,
+   "platform": [
+    "Instagram",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Fazla takipçim yok ama izlenme sayım yüksek videolarım hep keşfete düşüyor yayınlarım izleniyor keşfete düşüyor aktif kullanmaya yeni yeni başladım",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 1000,
+    "Hikâye": 500,
+    "Video": 500
    }
   },
   {
@@ -6061,6 +7089,28 @@
    }
   },
   {
+   "id": "8f09cfb6-09f2-4d13-b9fb-8b9a67b9e44b",
+   "ad": "Ebru burak",
+   "kullanici": "Miray.ebruli",
+   "kategoriler": [
+    "Yemek & Mutfak"
+   ],
+   "sehir": "Siirt",
+   "takipci": 450,
+   "platform": [
+    "Instagram",
+    "YouTube"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Ev hanımıyım kızımla birlikte yemek yapmayı çok seviyordum ve bunu kalıcı olarak markalaştırmak istiyorum.",
+   "fiyatlar": {
+    "Reels": 2000,
+    "Gönderi": 1000,
+    "Hikâye": 500,
+    "Video": 2000
+   }
+  },
+  {
    "id": "f3349e91-2bcf-418d-88d6-63ae5e14dfa1",
    "ad": "Merve özcan",
    "kullanici": "Ozcanmerrvee",
@@ -6272,6 +7322,51 @@
    }
   },
   {
+   "id": "662095cb-6831-4949-90ae-80c7cda684f6",
+   "ad": "Şükriye",
+   "kullanici": "sukriye_810",
+   "kategoriler": [
+    "Yemek & Mutfak",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Konya",
+   "takipci": 273,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Evli 2 çocuklu Konya ev hanımı",
+   "fiyatlar": {
+    "Reels": 600,
+    "Gönderi": 400,
+    "Hikâye": 250,
+    "Video": 700
+   }
+  },
+  {
+   "id": "9c1210e5-702f-4ca3-8ef6-07a2ddac7099",
+   "ad": "Şükriye Çinar",
+   "kullanici": "Bayan gülümse",
+   "kategoriler": [
+    "Yemek & Mutfak",
+    "Seyahat",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "Konya",
+   "takipci": 273,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Hakkımda\n\nMerhaba, ben Bayan Gülümse. 🌸\n\nInstagram hesabımda günlük yaşamdan kesitler, kahve, kitap, alışveriş, temizlik, yemek, geziler ve farklı yaşam içeriklerini samimi ve doğal bir şekilde paylaşıyorum.\n\nİçeriklerimde ürünleri yalnızca tanıtmak yerine, günlük hayatın içerisinde doğal bir şekilde kullanarak takipçilerime aktarmayı tercih ediyorum. Markaların ürünlerini kendi içerik tarzımla b",
+   "fiyatlar": {
+    "Reels": 600,
+    "Gönderi": 400,
+    "Hikâye": 250,
+    "Video": 700
+   }
+  },
+  {
    "id": "d156d0e8-45ba-45b3-9df5-6da30c2dd943",
    "ad": "Fatma",
    "kullanici": "Fatma boztaş",
@@ -6357,6 +7452,55 @@
     "Gönderi": 200,
     "Hikâye": 150,
     "Video": 500
+   }
+  },
+  {
+   "id": "e246d0b6-4d9a-4db6-b4a3-5e7f12764d57",
+   "ad": "Berşan Arslan",
+   "kullanici": "b.arslann06",
+   "kategoriler": [
+    "Otomotiv"
+   ],
+   "sehir": "Düzce",
+   "takipci": 210,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba ismim Berşan Düzce de ikametgah etmekteyim.Evliyim 24 yaşındayım instagrama gerek aşk gerek hüzün gerek komik araba ile ilgili vidolar yüklemekteyim.Bu yolda yürümek ve kendimi geliştirmek benim için çok önemli sizin desteğiniz tabi ki de bu dönüm noktamda çok önemli saygılarımı sunarım",
+   "fiyatlar": {
+    "Reels": 20,
+    "Hikâye": 15
+   }
+  },
+  {
+   "id": "398ff5e7-0078-4f15-a8cc-51f3f11d1a34",
+   "ad": "aysima Tosun",
+   "kullanici": "Aysima",
+   "kategoriler": [
+    "Teknoloji",
+    "Moda & Güzellik",
+    "Fitness & Sağlık",
+    "Yaşam & Lifestyle",
+    "Seyahat",
+    "Yemek & Mutfak",
+    "Gaming",
+    "Eğitim",
+    "Anne & Çocuk",
+    "Otomotiv"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 192,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben Aysima Tosun. İstanbul’da yaşayan bir üniversite öğrencisiyim. Moda, güzellik, yaşam tarzı, kişisel bakım, mekân keşifleri ve etkinliklere ilgi duyuyorum. Sosyal medyada estetik, özgün ve samimi içerikler üretmeyi hedefliyorum.\n\nMarkaların ürün ve hizmetlerini yaratıcı bir bakış açısıyla tanıtmak, deneyimlerimi takipçilerimle paylaşmak ve karşılıklı değer sağlayan iş birlikleri gerçek",
+   "fiyatlar": {
+    "Reels": 1000,
+    "Gönderi": 1000,
+    "Hikâye": 1000,
+    "Video": 1040
    }
   },
   {
@@ -6457,6 +7601,31 @@
     "Gönderi": 5000,
     "Hikâye": 2500,
     "Video": 6000
+   }
+  },
+  {
+   "id": "687d3c53-f681-4922-8032-541c5ed0f256",
+   "ad": "Altuğ",
+   "kullanici": "FUNDA",
+   "kategoriler": [
+    "Teknoloji",
+    "Moda & Güzellik",
+    "Yaşam & Lifestyle",
+    "Anne & Çocuk",
+    "Eğitim"
+   ],
+   "sehir": "Karabük",
+   "takipci": 100,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba!\n\nBen Funda Altuğ. Sosyal medya hesabımda markanızla uyumlu içerikler üreterek birlikte çalışmak isterim. Ürün/hizmet tanıtımı, reels ve story paylaşımları gibi çeşitli işbirliği formatlarına açığım.",
+   "fiyatlar": {
+    "Reels": 1500,
+    "Gönderi": 1000,
+    "Hikâye": 500,
+    "Video": 1000
    }
   },
   {
@@ -6568,6 +7737,28 @@
    }
   },
   {
+   "id": "9424a1b9-abe0-4e94-aa1d-01fca4160fcd",
+   "ad": "Nisa",
+   "kullanici": "nisiciko",
+   "kategoriler": [
+    "Teknoloji",
+    "Anne & Çocuk",
+    "Otomotiv",
+    "Fitness & Sağlık",
+    "Gaming"
+   ],
+   "sehir": "Kayseri",
+   "takipci": 42,
+   "platform": [
+    "Instagram",
+    "YouTube",
+    "TikTok"
+   ],
+   "dogrulanmis": false,
+   "hakkinda": "Merhaba, ben Nisa. Merak etmeyi seven ve öğrendiklerini paylaşmaktan keyif alan bir içerik üreticisiyim. Uluslararası İlişkiler öğrencisi olarak YouTube'da bilgi, kültür ve yaşam tarzı odaklı içerikler üretiyorum. \"Bir Ülke Bir Hafta\" serimle her hafta farklı bir ülkeyi birlikte keşfediyor, vloglarımla ise bu yolculuğun perde arkasını paylaşıyorum. Amacım; samimi, kaliteli ve uzun vadeli içerikler",
+   "fiyatlar": {}
+  },
+  {
    "id": "3636d930-5fd9-4d85-9018-6625cc80ec71",
    "ad": "Mehtap yakut",
    "kullanici": "mehtapyakutt",
@@ -6591,33 +7782,6 @@
    }
   },
   {
-   "id": "9424a1b9-abe0-4e94-aa1d-01fca4160fcd",
-   "ad": "Nisa Aras",
-   "kullanici": "nisiciko",
-   "kategoriler": [
-    "Teknoloji",
-    "Seyahat",
-    "Anne & Çocuk",
-    "Otomotiv",
-    "Yaşam & Lifestyle",
-    "Moda & Güzellik",
-    "Fitness & Sağlık",
-    "Gaming",
-    "Eğitim",
-    "Yemek & Mutfak"
-   ],
-   "sehir": "Kayseri",
-   "takipci": 35,
-   "platform": [
-    "TikTok",
-    "YouTube",
-    "Instagram"
-   ],
-   "dogrulanmis": false,
-   "hakkinda": "Merhaba, ben Nisa. Merak etmeyi seven ve öğrendiklerini paylaşmaktan keyif alan bir içerik üreticisiyim. Uluslararası İlişkiler öğrencisi olarak YouTube'da bilgi, kültür ve yaşam tarzı odaklı içerikler üretiyorum. \"Bir Ülke Bir Hafta\" serimle her hafta farklı bir ülkeyi birlikte keşfediyor, vloglarımla ise bu yolculuğun perde arkasını paylaşıyorum. Amacım; samimi, kaliteli ve uzun vadeli içerikler",
-   "fiyatlar": {}
-  },
-  {
    "id": "9a160112-0c80-4620-9823-c255c3dae06d",
    "ad": "Banu satıcı",
    "kullanici": "banuusatici",
@@ -6639,6 +7803,43 @@
     "Hikâye": 1000,
     "Video": 2500
    }
+  },
+  {
+   "id": "e470600c-56dd-4a71-96e4-b5d692b469f1",
+   "ad": "İrem aydemir",
+   "kullanici": "İrem",
+   "kategoriler": [
+    "Yaşam & Lifestyle",
+    "Seyahat",
+    "Yemek & Mutfak",
+    "Moda & Güzellik",
+    "Fitness & Sağlık"
+   ],
+   "sehir": "Kocaeli",
+   "takipci": 20,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Güzellik, kişisel bakım, günlük yaşam ve keyifli keşifler üzerine samimi içerikler üretiyorum. ✨ @hellovelunaa 'da hayatın içinden anları, deneyimlerimi ve önerilerimi paylaşıyorum. İçeriklerime göz atmayı unutmayın! 🤎",
+   "fiyatlar": {}
+  },
+  {
+   "id": "4dd3779f-01c9-4bf3-97fd-21e50758abd1",
+   "ad": "Rojin atak",
+   "kullanici": "Artoflume",
+   "kategoriler": [
+    "Seyahat",
+    "Yaşam & Lifestyle"
+   ],
+   "sehir": "İstanbul",
+   "takipci": 19,
+   "platform": [
+    "Instagram"
+   ],
+   "dogrulanmis": true,
+   "hakkinda": "Sanat ve günlük yaşantım hakkında içerik üretiyorum",
+   "fiyatlar": {}
   },
   {
    "id": "fbf9e97c-1c1d-4c2a-add6-8b02ceeaa466",
@@ -6977,6 +8178,18 @@
     "Hikâye": 1000,
     "Video": 1000
    }
+  },
+  {
+   "id": "1a185256-a003-4e75-97cb-5d1accd9ca06",
+   "ad": "Yağmur Tuana Yenigün",
+   "kullanici": "HeyTumi",
+   "kategoriler": [],
+   "sehir": "",
+   "takipci": 0,
+   "platform": [],
+   "dogrulanmis": false,
+   "hakkinda": "Selam! Ben Tuana. 23 yaşındayım. Eğlenmek istersen ekibe beklerim!\nKick:HeyTumi",
+   "fiyatlar": {}
   }
  ]
 }
