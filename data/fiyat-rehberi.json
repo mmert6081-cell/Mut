@@ -1,106 +1,106 @@
 {
  "kaynak": "https://isbirligim.com.tr",
- "cekilme": "2026-11-23",
- "tarih": "2026-11-23",
+ "cekilme": "2026-12-10",
+ "tarih": "2026-12-10",
  "takipciyeGore": [
   {
    "ad": "10 binin altı (nano/mikro)",
-   "adet": 340,
+   "adet": 708,
    "reels": 1500,
    "gonderi": 1000,
    "hikaye": 500
   },
   {
    "ad": "10–50 bin (mikro)",
-   "adet": 152,
-   "reels": 2500,
-   "gonderi": 2000,
+   "adet": 283,
+   "reels": 2000,
+   "gonderi": 1500,
    "hikaye": 1000
   },
   {
    "ad": "50–100 bin (orta)",
-   "adet": 38,
+   "adet": 52,
    "reels": 5000,
-   "gonderi": 2750,
-   "hikaye": 2000
+   "gonderi": 3000,
+   "hikaye": 1600
   },
   {
    "ad": "100 bin ve üzeri",
-   "adet": 41,
-   "reels": 6000,
-   "gonderi": 5000,
+   "adet": 61,
+   "reels": 5000,
+   "gonderi": 4000,
    "hikaye": 2000
   }
  ],
  "kategoriyeGore": [
   {
    "ad": "Yaşam & Lifestyle",
-   "adet": 365,
-   "reels": 2000,
-   "gonderi": 1500,
-   "hikaye": 750
+   "adet": 748,
+   "reels": 1500,
+   "gonderi": 1000,
+   "hikaye": 500
   },
   {
    "ad": "Moda & Güzellik",
-   "adet": 337,
-   "reels": 2000,
+   "adet": 680,
+   "reels": 1500,
    "gonderi": 1000,
-   "hikaye": 750
+   "hikaye": 500
   },
   {
    "ad": "Yemek & Mutfak",
-   "adet": 253,
-   "reels": 2000,
-   "gonderi": 1100,
-   "hikaye": 750
+   "adet": 585,
+   "reels": 1500,
+   "gonderi": 1000,
+   "hikaye": 500
   },
   {
    "ad": "Anne & Çocuk",
-   "adet": 200,
-   "reels": 2000,
+   "adet": 457,
+   "reels": 1500,
    "gonderi": 1000,
    "hikaye": 500
   },
   {
    "ad": "Seyahat",
-   "adet": 185,
-   "reels": 2000,
-   "gonderi": 1500,
-   "hikaye": 1000
-  },
-  {
-   "ad": "Fitness & Sağlık",
-   "adet": 121,
-   "reels": 2500,
-   "gonderi": 1500,
-   "hikaye": 1000
-  },
-  {
-   "ad": "Eğitim",
-   "adet": 108,
-   "reels": 2000,
-   "gonderi": 1500,
-   "hikaye": 1000
-  },
-  {
-   "ad": "Teknoloji",
-   "adet": 108,
+   "adet": 327,
    "reels": 2000,
    "gonderi": 1000,
    "hikaye": 750
   },
   {
-   "ad": "Gaming",
-   "adet": 39,
-   "reels": 1750,
+   "ad": "Teknoloji",
+   "adet": 242,
+   "reels": 2000,
    "gonderi": 1000,
-   "hikaye": 500
+   "hikaye": 650
+  },
+  {
+   "ad": "Fitness & Sağlık",
+   "adet": 227,
+   "reels": 2000,
+   "gonderi": 1000,
+   "hikaye": 750
+  },
+  {
+   "ad": "Eğitim",
+   "adet": 213,
+   "reels": 2000,
+   "gonderi": 1000,
+   "hikaye": 700
   },
   {
    "ad": "Otomotiv",
-   "adet": 37,
+   "adet": 86,
    "reels": 2000,
-   "gonderi": 1500,
+   "gonderi": 1000,
+   "hikaye": 775
+  },
+  {
+   "ad": "Gaming",
+   "adet": 83,
+   "reels": 2000,
+   "gonderi": 1000,
    "hikaye": 500
   }
  ]
