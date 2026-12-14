@@ -1,6 +1,6 @@
 {
  "kaynak": "https://isbirligim.com.tr",
- "cekilme": "2026-12-10",
+ "cekilme": "2026-12-14",
  "kampanyalar": [
   {
    "id": "42efee89-1ca0-45c5-a463-3db850b06f44",
@@ -125,10 +125,53 @@
    "son_basvuru": "10 Ocak 2027",
    "butce": "Teklife açık",
    "teslimatlar": [
-    "1 Instagram Reels veya TikTok videosu (dikey, 20-40 sn)",
-    "1 Instagram Story (@shaporenza etiketli, link/kod ile)"
+    "Her ürün için 1 Instagram Reels (dikey, en az 30 sn)",
+    "Her ürün için 1 Instagram Story (@shaporenza etiketli)",
+    "İki ürün gönderilirse toplam 2 Reels + 2 Story",
+    "Editlenmemiş ham çekimler (edit marka ekibince yapılır)"
    ],
-   "aciklama": "Shaporenza kadın iç giyim markasıdır. Bu kampanya ücretsiz ürün karşılığı (barter) PR çekimidir; nakit ödeme yapılmaz.\n\nSeçilen içerik üreticisine aşağıdaki iki üründen biri veya ikisi kargoyla gönderilir:\n1) Shaporenza Dik Duruş Destekli Toparlayıcı Sütyen – https://shaporenza.com/products/shaporenza-dik-durus-destekli-toparlayici-sutyen\n2) Shaporenza Görünmez Premium Tanga (Yüksek Bel) – https://shaporenza.com/products/shaporenza-gorunmez-premium-tanga-yuksek-bel\n\nİstenen içerik: Ürünü günlük kullanımda deneyip 1 adet dikey Instagram Reels veya TikTok videosu (20-40 sn) + 1 Story. Sütyende dik duruşu destekleyen toparlayıcı yapı ve balensiz rahatlık; tangada dikişsiz yüksek bel yapısının kıyafet altında iz yapmaması doğal bir şekilde gösterilmeli. @shaporenza etiketi ve #reklam / #işbirliği etiketi zorunludur. Sağlık iddiası, kesin duruş düzeltme vaadi veya yanıltıcı öncesi/sonrası kullanılmamalıdır.\n\nAyrıca isteyen içerik üreticilerine özel indirim kodu ve satış linki verilir; paylaşımları üzerinden gelen satışlardan komisyon kazanırlar.\nAranan: Sadece kadın içerik üreticileri. Moda, güzellik, kombin veya yaşam tarzı alanında içerik üreten, takipçilerinin çoğunluğu kadın olan, T"
+   "aciklama": "Shaporenza kadın iç giyim markasıdır. Bu kampanya ürün karşılığı (barter) PR çekimidir; nakit ödeme yapılmaz. Seçilen içerik üreticisine şu iki üründen biri veya ikisi gönderilir:\n1) Dik Duruş Destekli Toparlayıcı Sütyen – https://shaporenza.com/products/shaporenza-dik-durus-destekli-toparlayici-sutyen\n2) Görünmez Premium Tanga (Yüksek Bel) – https://shaporenza.com/products/shaporenza-gorunmez-premium-tanga-yuksek-bel\n\nİstenen: Gönderilen HER ÜRÜN İÇİN AYRI çekim: 1 dikey Instagram Reels (en az 30 sn) + 1 Story, @shaporenza etiketiyle. İki ürün gönderilirse toplam 2 Reels + 2 Story.\n\nTeslim: Ürünler elinize ulaştıktan sonra 7-10 gün içinde. Çekimleri editlemeden (kurgusuz, müziksiz) iletmeniz yeterli; edit işini kreatör ekibimiz yapıp size gönderir, paylaşımı ondan sonra yaparsınız. Gerekirse 1 revize istenebilir. Dikey format, iyi ışık ve birkaç yakın plan çekim rica ediyoruz.\n\nİçerikler Shaporenza hesaplarında ve Instagram reklamlarında kullanılabilir.\n\nİlerleyen süreçte içerik üreticilerine özel indirim kodu tanımlanır; kodla gelen satışlardan komisyon kazanırlar.\nAranan: Sadece kadın içerik üreticileri. Moda, güzellik, kombin veya yaşam tarzı alanında içerik üreten, takipçileri"
+  },
+  {
+   "id": "ee975273-de03-4916-9f16-801b6d1852c0",
+   "baslik": "Mobil Uygulamamız İçin Reels İşbirliği Arıyoruz - Ömür Boyu Üyelik Karşılığı",
+   "marka": "Dimmo App",
+   "kategori": "Yaşam & Lifestyle",
+   "son_basvuru": "1 Ocak 2027",
+   "butce": "Teklife açık",
+   "teslimatlar": [
+    "Hesabınıza ömür boyu üyelik tanımlıyoruz"
+   ],
+   "aciklama": "Mobil uygulamamızın kullanımını gösteren, kendi tarzınla hazırlayacağın kısa bir reels videosu bekliyoruz. Uygulamanın öne çıkan özelliklerini samimi ve doğal bir dille anlatman yeterli; abartılı iddialardan kaçınmanı rica ediyoruz."
+  },
+  {
+   "id": "0704724d-8416-40d9-a60d-49252168d5bf",
+   "baslik": "Dutyfreeparfum – Min. 2.000 TL Değerinde 100 ml Parfüm Karşılığı Tanıtım",
+   "marka": "Dutyfreeparfum",
+   "kategori": "Moda & Güzellik",
+   "son_basvuru": "27 Aralık 2026",
+   "butce": "Teklife açık",
+   "teslimatlar": [
+    "1 Reels (15-35 sn, ilk 3 sn ürün gösterimi ve koku deneyimi)",
+    "2 Hikâye (@dutyfreeparfum_com etiketi ve www.dutyfreeparfum.com bağlantısıyla)"
+   ],
+   "aciklama": "Dutyfreeparfum (www.dutyfreeparfum.com)(https://www.dutyfreeparfum.com) | @dutyfreeparfum_com) olarak yüksek esanslı, 100 ml tam boy kadın, unisex ve niş parfümlerimizi içerik üreticileriyle buluşturuyoruz. Satış değeri minimum 2.000 TL olan parfümünüzü kargosu bize ait şekilde ücretsiz gönderiyoruz; ürün sizde kalır. Ürünü günlük kullanımınızda deneyimlediğiniz samimi bir Reels videosu ve güncel \"1 Alana 1 Bedava\" kampanyamızı duyuran 2 Story paylaşımı rica ediyoruz. Başvurunuzda tercih ettiğiniz koku tarzını (kadın / unisex / niş) belirtebilirsiniz.\nAranan: • Ürünü gerçek kullanımda gösterin, ilk 3 saniyede parfüm şişesi net görünsün\n• 1 adet Reels (15–35 sn; koku tarifi, kalıcılık ve ilk izlenim anlatımıyla)\n• @dutyfreeparfum_com etiketli ve \"1 Alana 1 Bedava\" kampanyamızı vurgulayan 2 adet Story\n• Ürün tesliminden itibaren 7 gün içinde paylaşım (yayın öncesi kısa taslak onayı)\n• Paylaşım başında yasal olarak #Reklam Dutyfreeparfum ibaresi yer almalıdır\n• Üretilen içeriğin markamızın reklamlarında (3 ay) kullanım izni dahildir"
+  },
+  {
+   "id": "fef07c1a-fa5e-4f66-8f8f-93ab976ffcb7",
+   "baslik": "SAFLİN™ | Ürün Hediyeli UGC Video ve İçerik Üreticisi İş Birliği",
+   "marka": "Saflin",
+   "kategori": "Fitness & Sağlık",
+   "son_basvuru": "17 Aralık 2026",
+   "butce": "1.500 ₺",
+   "teslimatlar": [
+    "1 adet 30–60 saniyelik dikey UGC tanıtım videosu",
+    "Ürünün takılışını gösteren ham video klipleri",
+    "Ürünün günlük kullanımını gösteren ham video klipleri",
+    "Ürünün özelliklerini gösteren yakın plan çekimler",
+    "Videonun müziksiz, altyazısız ve filigransız orijinal hali"
+   ],
+   "aciklama": "SAFLİN olarak günlük yaşamda hareket konforunu destekleyen ürünlerimiz için doğal, samimi ve yaratıcı içerikler üretebilecek kişilerle iş birliği yapmak istiyoruz!\n\nSeçilen içerik üreticilerine SAFLİN Menisküs Destek Dizliğimizi kargo ücreti dahil tamamen ücretsiz olarak gönderiyoruz. Gönderilen ürün içerik üreticisinde kalacaktır.\n\n**Ürünümüzün öne çıkan özellikleri:**\n\n- 4 adet denge destek yayı\n- Ayarlanabilir çapraz destek kayışları\n- Açık diz kapağı tasarımı\n- Nefes alabilen kaliteli kumaş\n- Günlük kullanıma uygun yapı\n\n**İçerik beklentimiz:**\n\nÜrünün takılışını, günlük kullanımını ve öne çıkan özelliklerini gösteren, doğal ve samimi bir anlatıma sahip UGC videosu hazırlanması.\n\nYaşam tarzı, sağlık, spor, fitness ve günlük yaşam alanlarında içerik üreten kişilerin yanı sıra ebeveynleriyle birlikte içerik çekebilecek üreticilerin de başvurularını bekliyoruz.\n\nProfesyonel kamera veya yüksek takipçi sayısı şartımız bulunmamaktadır. Bizim için içerik kalitesi, doğal anlatım ve kamera karşısındaki samimiyet daha önemlidir.\n\nİş birliğimiz ürün karşılığı (barter) gerçekleştirilecektir. Başarılı içerik üreticileriyle ilerleyen dönemlerde ücretli ve uzun vadeli iş birliklerine açığız.\n"
   }
  ]
 }

@@ -40,7 +40,7 @@ const kisa = (inf) => ({
   id: inf.id, ad: inf.ad, kullanici: inf.kullanici, kategoriler: inf.kategoriler, sehir: inf.sehir || null,
   takipci: inf.takipci, platform: inf.platform, dogrulanmis: inf.dogrulanmis, fiyatlar: gf(inf),
   ...(supheli(inf).length ? { gecersiz_fiyat: supheli(inf) } : {}),
-  profil_url: `${SITE}/influencer/${inf.id}`,
+  profil_url: inf.adres ?? `${SITE}/influencer/${inf.id}`,
 });
 
 /** Filtrele + puanla. Puan: kategori odağı, şehir, doğrulama, fiyat bilgisi, bütçeye uygunluk, anahtar kelime. */

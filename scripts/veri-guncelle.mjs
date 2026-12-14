@@ -92,8 +92,13 @@ async function havuz(isler, n, fn) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const sitemap = await get(`${B}/sitemap.xml`);
-  const ids = [...new Set([...sitemap.matchAll(/\/influencer\/([0-9a-f-]{36})/g)].map((m) => m[1]))];
-  const influencerlar = (await havuz(ids, 6, async (id) => profilAyristir(id, await get(`${B}/influencer/${id}`))))
+  // Profil adresleri Aralık 2026'da UUID'den okunur kullanıcı adına (slug) geçti; ikisini de kabul et.
+  const ids = [...new Set([...sitemap.matchAll(/\/influencer\/([^<"'\s/?#]+)/g)].map((m) => m[1]))];
+  const influencerlar = (await havuz(ids, 6, async (slug) => {
+    const html = await get(`${B}/influencer/${slug}`);
+    const uuid = /^[0-9a-f-]{36}$/.test(slug) ? slug : html.match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/)?.[0];
+    return { ...profilAyristir(uuid ?? slug, html), adres: `${B}/influencer/${slug}` };
+  }))
     .sort((a, b) => b.takipci - a.takipci);
   const fiyatRehberi = fiyatRehberiAyristir(await get(`${B}/influencer-fiyatlari`));
   const kIds = [...new Set([...sitemap.matchAll(/\/kampanya\/([0-9a-f-]{36})/g)].map((m) => m[1]))];
