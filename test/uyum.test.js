@@ -47,3 +47,28 @@ test("reklam veren adı eksik, yapay zekâ ve indirim bilgisi", () => {
 test("boş metin", () => {
   assert.equal(uyumKontrol({ metin: "  " }).sonuc, "duzeltilmeli");
 });
+
+test("vize/oturum garantisi -> hata", () => {
+  const r = uyumKontrol({ metin: "Reklam | @globalinvest İspanya'da garantili oturum! Vatandaşlık kesin, ret garantisi yok.", reklam_veren: "globalinvest" });
+  assert.equal(r.sonuc, "riskli");
+  assert.ok(r.bulgular.some((b) => b.kural === "garanti_vaadi" && b.seviye === "hata"));
+});
+
+test("kesin kazanç vaadi -> hata", () => {
+  const r = uyumKontrol({ metin: "Reklam | @fgstrade Bu eğitimle ayda 50.000 TL kazan, kesin kazanç ve risksiz getiri!", reklam_veren: "fgstrade" });
+  const k = r.bulgular.find((b) => b.kural === "kesin_kazanc");
+  assert.ok(k && k.seviye === "hata");
+  assert.match(k.aciklama, /kesin kazanç/);
+});
+
+test("sürekli indirim uyarı, önceki fiyat bilgi", () => {
+  const r = uyumKontrol({ metin: "Reklam | @dutyfree Burada sürekli indirim var! 4.000 TL yerine 2.000 TL, %50 indirim 31 Aralık'a kadar geçerli.", reklam_veren: "dutyfree" });
+  assert.ok(r.bulgular.some((b) => b.kural === "surekli_indirim" && b.seviye === "uyari"));
+  assert.ok(r.bulgular.some((b) => b.kural === "onceki_fiyat" && b.seviye === "bilgi"));
+});
+
+test("yeni kurallar temiz metinde tetiklenmez", () => {
+  const r = uyumKontrol({ metin: "Reklam | @retni Retni tatlı soslarını kahvaltıda denedim, en sevdiğim karamel oldu.", reklam_veren: "retni" });
+  assert.ok(!r.bulgular.some((b) => ["garanti_vaadi", "kesin_kazanc", "surekli_indirim", "onceki_fiyat"].includes(b.kural)));
+  assert.equal(r.sonuc, "uygun");
+});

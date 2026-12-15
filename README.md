@@ -26,7 +26,10 @@ LLM'siz, deterministik ve test edilmiş fonksiyonlar. Claude bunları çağırı
   - üstünlük iddiası,
   - çocuklara doğrudan çağrı,
   - yapay zekâ beyanı,
-  - indirim koşulları.
+  - indirim koşulları,
+  - vize/oturum/vatandaşlık garantisi,
+  - kesin/risksiz kazanç vaadi,
+  - sürekli indirim algısı ve önceki fiyat kıyası.
 
   Hukuki görüş değildir.
 

@@ -184,6 +184,18 @@ const YZ_ANMA = /(yapay zek[aâ]|\bai\b|\byz\b)/;
 const YZ_BEYAN = /(yapay zek[aâ] (ile|kullanılarak) (üretil|oluşturul|düzenlen)|#yapayzeka|#yz\b|#aigenerated)/;
 const ZAYIF_ETIKET = /(#?i[sş] ?birli[gğ]i|#?sponsorlu|#ad\b|#?gifted|#?hediye)/;
 const GUCLU_ETIKET = /(#reklam\b|#tan[ıi]t[ıi]m\b|\breklam\b|\btan[ıi]t[ıi]m\b)/;
+const GARANTI_GOC = [
+  /(garantili|garanti(li)?|kesin|%\s?100|yüzde ?100) (onayl[ıi] )?(vize|oturum|vatandaşlık|golden visa|green card|çalışma izni)/,
+  /(vize|oturum|vatandaşlık|çalışma izni)(nı|ni|nu|nü|yı|yi|yu|yü|u|ü|ı|i)? (garantili|garanti(si)?|kesin)/,
+  /(onay|ret) garantisi/, /reddedilme(z|me riski yok)/,
+];
+const KESIN_KAZANC = [
+  /kesin kazan[çc]/, /garantili (kazan[çc]|getiri|gelir|kâr|kar)\b/, /(kazan[çc]|getiri|kâr|kar) garantisi/,
+  /risksiz (kazan[çc]|getiri|yatırım)/, /zarar etme(z|zsiniz|me ihtimali yok)/, /\bsabit getiri garantisi/,
+  /(günde|ayda|haftada) [\d.]+ ?(tl|₺|\$|dolar|euro) kazan/, /paranı(zı)? (ikiye|katla)/,
+];
+const SUREKLI_INDIRIM = [/sürekli indirim/, /her zaman indirim/, /hep (%|yüzde) ?\d+/, /(her gün|365 gün) (%|yüzde|indirim)/, /indirim bitmiyor/];
+const ONCEKI_FIYAT = /([\d.,]+ ?(tl|₺) yerine)|(önceki fiyat)|(normal fiyat[ıi])|(piyasa fiyat[ıi])|(etiket fiyat[ıi])|(değerinde)/;
 const INDIRIM = /(%\s?\d+|\d+\s?%)\s*(indirim|i̇ndirim)|indirim kodu/;
 
 /**
@@ -265,6 +277,31 @@ function uyumKontrol(girdi) {
   if (INDIRIM.test(m) && !/(geçerli|son gün|tarih|kadar)/.test(m)) {
     ekle("bilgi", "indirim_kosullari", "İndirim/kod var ama süre veya koşul belirtilmemiş.",
       "\"…tarihine kadar geçerli\" gibi süre ve koşulu ekleyin.");
+  }
+
+  // 8) Göç / vize / oturum garantisi
+  const goc = GARANTI_GOC.filter((r) => r.test(m)).map((r) => m.match(r)[0]);
+  if (goc.length) {
+    ekle("hata", "garanti_vaadi", `Sonucu resmi makamlara bağlı bir işlem için garanti vaadi: ${[...new Set(goc)].join(", ")}. Vize, oturum ve vatandaşlık kararını devlet verir; garanti ifadesi aldatıcı reklam sayılabilir.`,
+      "\"Garantili/kesin\" yerine \"başvuru sürecinde danışmanlık\" deyin; programın güncel olarak yürürlükte olduğunu resmi kaynaktan doğrulayıp kaynağı belirtin.");
+  }
+
+  // 9) Kesin kazanç / risksiz getiri
+  const kazanc = KESIN_KAZANC.filter((r) => r.test(m)).map((r) => m.match(r)[0]);
+  if (kazanc.length) {
+    ekle("hata", "kesin_kazanc", `Kesin/risksiz kazanç vaadi: ${[...new Set(kazanc)].join(", ")}. Kazanç veya getiri garanti edilemez; yatırım ve sermaye piyasası ürünlerinde bu tür vaatler ayrıca SPK mevzuatına takılır.`,
+      "Kazancı garanti eden ifadeyi kaldırın; \"kazanç kişiye göre değişir, risk içerir\" uyarısını ekleyin ve kendi sonucunuzu genelleme gibi sunmayın.");
+  }
+
+  // 10) Sürekli indirim algısı ve önceki fiyat
+  const surekli = SUREKLI_INDIRIM.filter((r) => r.test(m)).map((r) => m.match(r)[0]);
+  if (surekli.length) {
+    ekle("uyari", "surekli_indirim", `Sürekli indirim algısı yaratan ifade: ${[...new Set(surekli)].join(", ")}. Reklam Kurulu Kasım 2026'da sürekli/yüksek indirim algısı yaratan reklama durdurma ve idari para cezası verdi.`,
+      "İndirimin başlangıç–bitiş tarihini ve hangi ürünlerde geçerli olduğunu yazın; kalıcı fiyatı \"indirim\" diye sunmayın.");
+  }
+  if (ONCEKI_FIYAT.test(m) && (INDIRIM.test(m) || /indirim|yerine/.test(m))) {
+    ekle("bilgi", "onceki_fiyat", "Metinde önceki fiyat/ürün değeri kıyası var. İndirimde gösterilen önceki fiyat, indirimden önceki son 30 gündeki en düşük satış fiyatı olmalı.",
+      "Kıyas fiyatının markanın gerçek satış fiyatı olduğunu teyit edin; emin değilseniz yalnızca güncel fiyatı yazın.");
   }
 
   const hata = bulgular.filter((b) => b.seviye === "hata").length;
